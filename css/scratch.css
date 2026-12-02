@@ -281,8 +281,8 @@
 
 @media (max-width: 520px) {
   .scratch-section {
-    padding: 32px 16px;
-    margin: 35px 12px;
+    padding: 32px 14px;
+    margin: 32px auto;
   }
   .scratch-title {
     font-size: 40px;

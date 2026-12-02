@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>Avani &amp; Divyang | Royal Wedding Invitation</title>
   <meta name="description" content="Wedding celebration of Avani Makwana & Divyang Rathod - 17th January 2027. અવની મકવાણા અને દિવ્યાંગ રાઠોડનો શુભ લગ્ન મહોત્સવ.">
-  <link rel="icon" type="image/svg+xml" href="assets/images/ad-logo.svg">
+  <link rel="icon" type="image/png" href="assets/images/ad-full-logo.png">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/envelope.css">
-  <link rel="stylesheet" href="css/scratch.css">
+  <link rel="stylesheet" href="css/style.css?v=2.3">
+  <link rel="stylesheet" href="css/envelope.css?v=2.3">
+  <link rel="stylesheet" href="css/scratch.css?v=2.3">
 </head>
 <body>
 
@@ -32,28 +32,24 @@
             <span class="lang-en">|| Shree Ganeshay Namah ||</span>
             <span class="lang-gu">॥ શ્રી ગણેશાય નમઃ ॥</span>
           </div>
-          <img src="assets/images/ad-logo.svg" alt="AD Monogram" class="slip-crest">
-          <div class="slip-names">
-            <span class="lang-en">Avani &amp; Divyang</span>
-            <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 28px;">અવની &amp; દિવ્યાંગ</span>
-          </div>
+          <img src="assets/images/ad-full-logo.png" alt="AD Monogram" class="slip-crest">
           <div class="slip-fullnames">
             <span class="lang-en">Avani Makwana &amp; Divyang Rathod</span>
             <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 13px;">અવની મકવાણા સંગાથે દિવ્યાંગ રાઠોડ</span>
           </div>
           <div class="slip-date">
-            <span class="lang-en">17TH JANUARY 2027</span>
-            <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">૧૭ જાન્યુઆરી ૨૦૨૭</span>
+            <span class="lang-en">CORDIAL WEDDING INVITATION</span>
+            <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">સ્નેહભર્યું લગ્ન નિમંત્રણ</span>
           </div>
         </div>
 
         <!-- Top Flap -->
         <div class="flap-top"></div>
 
-        <!-- Wax Seal: Always A & D -->
+        <!-- Front Cover Emblem: First Logo AD Monogram ONLY (No Name, No Date) -->
         <div id="wax-seal" class="wax-seal">
           <div class="wax-seal-inner">
-            <span class="wax-seal-text">AD</span>
+            <img src="assets/images/ad-cover-monogram.png" alt="AD" class="wax-seal-logo">
           </div>
         </div>
       </div>
@@ -72,9 +68,8 @@
        ====================================================================== -->
   <header class="site-header">
     <div class="nav-container">
-      <a href="#hero" class="nav-monogram">
-        <img src="assets/images/ad-logo.svg" alt="AD" class="nav-monogram-icon">
-        <span>A &amp; D</span>
+      <a href="#hero" class="nav-monogram" aria-label="Avani & Divyang Home">
+        <img src="assets/images/ad-full-logo.png" alt="AD Avani & Divyang" class="nav-monogram-icon">
       </a>
 
       <div class="nav-controls">
@@ -109,9 +104,9 @@
         <p class="shree-shlok lang-gu">“વક્રતુણ્ડ મહાકાય સૂર્યકોટિ સમપ્રભ । નિર્વિઘ્નં કુરુ મે દેવ સર્વકાર્યેષુ સર્વદા ॥”</p>
       </div>
 
-      <!-- Luxury AD Monogram Logo Crest (Deep Crimson, No Gold) -->
+      <!-- Whole AD Monogram Logo Crest (Second Logo) -->
       <div class="ad-crest-wrapper" onclick="window.reopenEnvelope()" title="Click to view Envelope opening animation again">
-        <img src="assets/images/ad-logo.svg" alt="Avani & Divyang Monogram Logo" class="ad-crest-img">
+        <img src="assets/images/ad-full-logo.png" alt="Avani & Divyang 17.01.2027 Logo" class="ad-crest-img">
       </div>
 
       <p class="wedding-invite-heading lang-en">Together with their families, invite you to celebrate</p>
@@ -258,26 +253,29 @@
   <!-- ======================================================================
        GROOM SIDE / BRIDE SIDE FILTER PILL
        ====================================================================== -->
-  <div class="container">
+  <div class="container" id="schedule">
     <div class="side-selector-container">
       <div class="side-toggle-pill">
-        <button class="side-btn active" data-side="groom">
-          <span class="lang-en">🤵 Groom's Side (Divyang Rathod)</span>
-          <span class="lang-gu">🤵 વર પક્ષ (દિવ્યાંગ રાઠોડ)</span>
+        <button type="button" class="side-btn active" data-side="groom">
+          <span class="lang-en">🤵 Groom's Side</span>
+          <span class="side-btn-sub lang-en">Divyang Rathod • Satapar</span>
+          <span class="lang-gu">🤵 વર પક્ષ</span>
+          <span class="side-btn-sub lang-gu">દિવ્યાંગ રાઠોડ • સતાપર</span>
         </button>
-        <button class="side-btn" data-side="bride">
-          <span class="lang-en">👰 Bride's Side (Avani Makwana)</span>
-          <span class="lang-gu">👰 કન્યા પક્ષ (અવની મકવાણા)</span>
+        <button type="button" class="side-btn" data-side="bride">
+          <span class="lang-en">👰 Bride's Side</span>
+          <span class="side-btn-sub lang-en">Avani Makwana • Junagadh</span>
+          <span class="lang-gu">👰 કન્યા પક્ષ</span>
+          <span class="side-btn-sub lang-gu">અવની મકવાણા • જૂનાગઢ</span>
         </button>
       </div>
     </div>
   </div>
 
   <!-- ======================================================================
-       WEDDING ITINERARY & CEREMONY CARDS CAROUSEL
-       (Attire / Paridhan Removed as Requested)
+       WEDDING ITINERARY & CEREMONY CARDS (DISTINCT GROOM & BRIDE SCHEDULES)
        ====================================================================== -->
-  <section class="section-wrapper">
+  <section class="section-wrapper" style="padding-top: 30px;">
     <div class="container">
       <div class="section-header-box">
         <span class="section-mini-subtitle lang-en">Wedding Itinerary</span>
@@ -291,227 +289,452 @@
         </div>
       </div>
 
-      <!-- Carousel Navigation Controls -->
       <div class="itinerary-carousel-container">
-        <div class="carousel-nav-arrows">
-          <button id="carousel-prev" class="carousel-btn" aria-label="Previous event">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
-          <button id="carousel-next" class="carousel-btn" aria-label="Next event">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
-          </button>
+        <!-- Schedule Side Context Banner & Day Filter -->
+        <div class="schedule-controls-bar">
+          <div id="schedule-side-banner" class="schedule-side-banner">
+            <span class="lang-en" id="banner-text-en">🤵 Groom's Schedule • Satapar (16 Jan) &amp; Jaan to Junagadh (17 Jan)</span>
+            <span class="lang-gu" id="banner-text-gu">🤵 વર પક્ષ સમયાવલી • સતાપર (૧૬ જાન્યુ.) અને જાન જૂનાગઢ (૧૭ જાન્યુ.)</span>
+          </div>
+
+          <div class="day-filter-bar" role="tablist" aria-label="Filter ceremonies by day">
+            <button type="button" class="day-filter-btn active" data-day-filter="all">
+              <span class="lang-en">All Days</span>
+              <span class="lang-gu">બધા પ્રસંગો</span>
+            </button>
+            <button type="button" class="day-filter-btn" data-day-filter="16">
+              <span class="lang-en">16 Jan</span>
+              <span class="lang-gu">૧૬ જાન્યુ.</span>
+            </button>
+            <button type="button" class="day-filter-btn" data-day-filter="17">
+              <span class="lang-en">17 Jan</span>
+              <span class="lang-gu">૧૭ જાન્યુ.</span>
+            </button>
+          </div>
         </div>
 
-        <div id="itinerary-track" class="itinerary-track">
+        <!-- ==========================================================
+             1. GROOM'S SIDE SCHEDULE (DIVYANG RATHOD - SATAPAR)
+             ========================================================== -->
+        <div id="schedule-groom" class="schedule-pane active">
+          <div class="itinerary-track">
 
-          <!-- 1. Mandap Ropan -->
-          <div class="event-card" data-day="16">
-            <div class="event-num-badge">
-              <span class="lang-en">01</span>
-              <span class="lang-gu">૧</span>
+            <!-- Groom 1. Mandap Ropan -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">01</span>
+                <span class="lang-gu">૧</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/mandap.svg" alt="Mandap Ropan">
+              </div>
+              <h3 class="event-title-main lang-en">Mandap Ropan</h3>
+              <div class="event-title-sub lang-en">Sacred Mandap Installation</div>
+              <h3 class="event-title-main lang-gu">માંડવ રોપણ</h3>
+              <div class="event-title-sub lang-gu">ગણેશ સ્થાપના અને માંડવા પૂજન</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 08:00 AM Morning</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૮:૦૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Seeking divine blessings of Lord Ganesha with the holy installation of the wedding mandap.</p>
+              <p class="event-desc lang-gu">શ્રી ગણેશજીની સ્થાપના અને મંગલ કલશ પૂજન સાથે શુભ લગ્ન મહોત્સવનો પવિત્ર પ્રારંભ.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
+                <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
+              </div>
             </div>
-            <div class="event-icon-box">
-              <img src="assets/images/mandap.svg" alt="Mandap Ropan">
+
+            <!-- Groom 2. Haldi Ceremony -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">02</span>
+                <span class="lang-gu">૨</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/haldi.svg" alt="Haldi Ceremony">
+              </div>
+              <h3 class="event-title-main lang-en">Haldi Ceremony</h3>
+              <div class="event-title-sub lang-en">Golden Turmeric Blessings</div>
+              <h3 class="event-title-main lang-gu">પીઠી રસમ</h3>
+              <div class="event-title-sub lang-gu">સુવર્ણ હળદી અને સ્નેહ અભિષેક</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 10:00 AM Morning</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૧૦:૦૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Adorning Divyang in pure fragrant turmeric paste, rose petals, and elders' loving blessings.</p>
+              <p class="event-desc lang-gu">કેસર-ચંદન અને હળદીના ઉબટાનથી વરરાજા દિવ્યાંગને સ્નેહપૂર્ણ શૃંગાર અને વડીલોના આશીર્વાદ.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
+                <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
+              </div>
             </div>
-            <h3 class="event-title-main lang-en">Mandap Ropan</h3>
-            <div class="event-title-sub lang-en">Sacred Mandap Installation</div>
-            <h3 class="event-title-main lang-gu">માંડવ રોપણ</h3>
-            <div class="event-title-sub lang-gu">ગણેશ સ્થાપના અને માંડવા પૂજન</div>
-            <ul class="event-info-list">
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
-                <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span class="lang-en"><strong>Time:</strong> 08:00 AM Morning</span>
-                <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૮:૦૦ કલાકે</span>
-              </li>
-            </ul>
-            <p class="event-desc lang-en">Seeking divine blessings of Lord Ganesha with the holy installation of the wedding mandap.</p>
-            <p class="event-desc lang-gu">શ્રી ગણેશજીની સ્થાપના અને મંગલ કલશ પૂજન સાથે શુભ લગ્ન મહોત્સવનો પવિત્ર પ્રારંભ.</p>
-            <div class="event-location-pill">
-              <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
-              <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
+
+            <!-- Groom 3. Gotido & Mameru -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">03</span>
+                <span class="lang-gu">૩</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/gotido.svg" alt="Gotido Ceremony">
+              </div>
+              <h3 class="event-title-main lang-en">Gotido &amp; Mameru</h3>
+              <div class="event-title-sub lang-en">Auspicious Welcoming Ritual</div>
+              <h3 class="event-title-main lang-gu">ગોતિડો ઉત્સવ</h3>
+              <div class="event-title-sub lang-gu">મોસાળ પક્ષ સ્વાગત અને દીપ પૂજન</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 05:00 PM Evening</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૫:૦૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Sacred ceremonial lamps, welcoming of maternal family, and joyful folk celebrations at Satapar.</p>
+              <p class="event-desc lang-gu">શુભ દીપાવલી શૈલીમાં ગરબો અને મોસાળું વધાવીને સ્નેહમિલનની ભવ્ય ઉજવણી.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
+                <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
+              </div>
             </div>
+
+            <!-- Groom 4. Preeti Bhojan -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">04</span>
+                <span class="lang-gu">૪</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/dinner.svg" alt="Preeti Bhojan">
+              </div>
+              <h3 class="event-title-main lang-en">Preeti Bhojan</h3>
+              <div class="event-title-sub lang-en">Grand Evening Banquet</div>
+              <h3 class="event-title-main lang-gu">શુભ પ્રીતિ ભોજન</h3>
+              <div class="event-title-sub lang-gu">સાંજનું મિષ્ટાન અને ભોજન સમારંભ</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 07:30 PM Evening</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૭:૩૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">A lavish feast of traditional sweets, savories, and authentic Kathiyawadi flavors for all family and guests.</p>
+              <p class="event-desc lang-gu">શુદ્ધ ઘીના કંસાર, પરંપરાગત મિષ્ટાન્ન અને કાઠિયાવાડી સ્વાદિષ્ટ વાનગીઓનો ભવ્ય થાળ.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
+                <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
+              </div>
+            </div>
+
+            <!-- Groom 5. Dandiya Raas Night -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">05</span>
+                <span class="lang-gu">૫</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/dandiya.svg" alt="Dandiya Raas Night">
+              </div>
+              <h3 class="event-title-main lang-en">Dandiya Raas Night</h3>
+              <div class="event-title-sub lang-en">Garba &amp; Dandiya Beats</div>
+              <h3 class="event-title-main lang-gu">દાંડિયા નાઈટ</h3>
+              <div class="event-title-sub lang-gu">મહારાસ અને ગરબા ઉત્સવ</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 11:00 PM till Late Night</span>
+                  <span class="lang-gu"><strong>સમય:</strong> રાત્રે ૧૧:૦૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Celebrate under the Satapar stars with rhythmic Dandiya beats, folk melodies, and vibrant dance.</p>
+              <p class="event-desc lang-gu">ઢોલના તાલે અને દાંડિયાના ખખડાટે સતાપરના આંગણે ગુજરાતના રંગે રંગાવાનો મંગલ પ્રસંગ.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
+                <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
+              </div>
+            </div>
+
+            <!-- Groom 6. Jaan Prasthan & Wedding Day -->
+            <div class="event-card" data-day="17" style="border: 1.5px solid var(--gold-primary);">
+              <div class="event-num-badge" style="background: linear-gradient(135deg, #7a3e46, #4d2127); color: #fff;">
+                <span class="lang-en">06</span>
+                <span class="lang-gu">૬</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/wedding.svg" alt="Jaan Prasthan & Hast Melap">
+              </div>
+              <h3 class="event-title-main lang-en">Jaan &amp; Hast Melap</h3>
+              <div class="event-title-sub lang-en">Baraat Departure &amp; Sacred Wedding</div>
+              <h3 class="event-title-main lang-gu">જાન પ્રસ્થાન અને શુભ લગ્ન</h3>
+              <div class="event-title-sub lang-gu">જાન આગમન, હસ્ત મેળાપ અને મંગલ ફેરા</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 17th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૭ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Jaan Departure:</strong> 06:30 AM from Satapar</span>
+                  <span class="lang-gu"><strong>જાન પ્રસ્થાન:</strong> સવારે ૦૬:૩૦ કલાકે (સતાપરથી)</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Wedding Lunch:</strong> 12:30 PM Noon</span>
+                  <span class="lang-gu"><strong>શુભ ભોજન:</strong> બપોરે ૧૨:૩૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Royal Jaan procession departing from Satapar to Junagadh for Hast Melap, sacred vows &amp; bringing Avani home.</p>
+              <p class="event-desc lang-gu">સતાપરથી જૂનાગઢ જાન પ્રસ્થાન, શુભ હસ્ત મેળાપ, સપ્તપદીના ફેરા અને અવનીનું ગૃહપ્રવેશ સ્વાગત.</p>
+              <div class="event-location-pill" style="background: rgba(122, 62, 70, 0.12); font-weight: 600;">
+                <span class="lang-en">📍 Satapar → Junagadh, Gujarat (362001)</span>
+                <span class="lang-gu">📍 સતાપરથી જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
+              </div>
+            </div>
+
           </div>
+        </div>
 
-          <!-- 2. Haldi Ceremony -->
-          <div class="event-card" data-day="16">
-            <div class="event-num-badge">
-              <span class="lang-en">02</span>
-              <span class="lang-gu">૨</span>
+        <!-- ==========================================================
+             2. BRIDE'S SIDE SCHEDULE (AVANI MAKWANA - JUNAGADH)
+             ========================================================== -->
+        <div id="schedule-bride" class="schedule-pane">
+          <div class="itinerary-track">
+
+            <!-- Bride 1. Ganesh Sthapana & Mandap Mahurat -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">01</span>
+                <span class="lang-gu">૧</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/mandap.svg" alt="Ganesh Sthapana & Mandap Mahurat">
+              </div>
+              <h3 class="event-title-main lang-en">Mandap Mahurat</h3>
+              <div class="event-title-sub lang-en">Ganesh Sthapana &amp; Kalash Puja</div>
+              <h3 class="event-title-main lang-gu">માંડવા મુહૂર્ત</h3>
+              <div class="event-title-sub lang-gu">ગણેશ સ્થાપના અને શુભ કલશ પૂજન</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 09:00 AM Morning</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૯:૦૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Invocation of Lord Ganesha and installation of the auspicious bridal Mandap at the Makwana residence.</p>
+              <p class="event-desc lang-gu">મકવાણા પરિવારના આંગણે શ્રી ગણેશ પૂજન, કુળદેવી વંદના અને શુભ માંડવા મુહૂર્ત.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Junagadh, Gujarat (362001)</span>
+                <span class="lang-gu">📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
+              </div>
             </div>
-            <div class="event-icon-box">
-              <img src="assets/images/haldi.svg" alt="Haldi Ceremony">
+
+            <!-- Bride 2. Mehendi & Pithi Rasam -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">02</span>
+                <span class="lang-gu">૨</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/haldi.svg" alt="Mehendi & Pithi Rasam">
+              </div>
+              <h3 class="event-title-main lang-en">Mehendi &amp; Pithi</h3>
+              <div class="event-title-sub lang-en">Bridal Henna, Turmeric &amp; Folk Songs</div>
+              <h3 class="event-title-main lang-gu">મહેંદી અને પીઠી રસમ</h3>
+              <div class="event-title-sub lang-gu">શગુન મહેંદી અને લગ્ન ગીત</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 11:30 AM Morning</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૧૧:૩૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Delicate bridal Mehendi patterns, joyful Lagna Geet melodies, and golden turmeric blessings for Avani.</p>
+              <p class="event-desc lang-gu">અવનીના હાથમાં પ્રેમની મહેંદી, મધુર લગ્નગીતો અને મંગળ પીઠી ચોળવાનો આનંદોત્સવ.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Junagadh, Gujarat (362001)</span>
+                <span class="lang-gu">📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
+              </div>
             </div>
-            <h3 class="event-title-main lang-en">Haldi Ceremony</h3>
-            <div class="event-title-sub lang-en">Golden Turmeric Blessings</div>
-            <h3 class="event-title-main lang-gu">પીઠી રસમ</h3>
-            <div class="event-title-sub lang-gu">સુવર્ણ હળદી અને સ્નેહ અભિષેક</div>
-            <ul class="event-info-list">
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
-                <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span class="lang-en"><strong>Time:</strong> 10:00 AM Morning</span>
-                <span class="lang-gu"><strong>સમય:</strong> સવારે ૧૦:૦૦ કલાકે</span>
-              </li>
-            </ul>
-            <p class="event-desc lang-en">Adorning the couple in pure fragrant turmeric paste, rose petals, and loving blessings.</p>
-            <p class="event-desc lang-gu">કેસર-ચંદન અને હળદીના ઉબટાનથી નવયુગલને સ્નેહપૂર્ણ શૃંગાર અને વડીલોના આશીર્વાદ.</p>
-            <div class="event-location-pill">
-              <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
-              <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
+
+            <!-- Bride 3. Mameru & Mosalu Welcome -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">03</span>
+                <span class="lang-gu">૩</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/gotido.svg" alt="Mameru & Mosalu">
+              </div>
+              <h3 class="event-title-main lang-en">Mameru &amp; Mosalu</h3>
+              <div class="event-title-sub lang-en">Welcoming the Maternal Family</div>
+              <h3 class="event-title-main lang-gu">મામેરું અને મોસાળું</h3>
+              <div class="event-title-sub lang-gu">મોસાળ પક્ષનું ભવ્ય સ્વાગત</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 04:30 PM Evening</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૪:૩૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Warm ceremonial reception for the bride's maternal uncle family presenting the blessed Panetar &amp; gifts.</p>
+              <p class="event-desc lang-gu">કન્યાના મોસાળ પક્ષનું સામૈયું, પાનેતર-ચૂંદડી અર્પણ અને સ્નેહભર્યા આશીર્વચન.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Junagadh, Gujarat (362001)</span>
+                <span class="lang-gu">📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
+              </div>
             </div>
+
+            <!-- Bride 4. Sangeet Sandhya & Dinner -->
+            <div class="event-card" data-day="16">
+              <div class="event-num-badge">
+                <span class="lang-en">04</span>
+                <span class="lang-gu">૪</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/dandiya.svg" alt="Sangeet & Garba">
+              </div>
+              <h3 class="event-title-main lang-en">Sangeet &amp; Garba</h3>
+              <div class="event-title-sub lang-en">Dinner &amp; Musical Celebration</div>
+              <h3 class="event-title-main lang-gu">સંગીત સંધ્યા અને ગરબા</h3>
+              <div class="event-title-sub lang-gu">ભોજન સમારંભ અને રાસ ગરબા</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 07:30 PM Evening</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૭:૩૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Evening family banquet in Junagadh followed by joyful Sangeet performances &amp; traditional Garba.</p>
+              <p class="event-desc lang-gu">જૂનાગઢ ખાતે સ્નેહભોજન બાદ પરિવારજનોના સંગીત નૃત્ય અને મનમોહક ગરબાની રમઝટ.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Junagadh, Gujarat (362001)</span>
+                <span class="lang-gu">📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
+              </div>
+            </div>
+
+            <!-- Bride 5. Jaan Agaman & Ponkhu -->
+            <div class="event-card" data-day="17">
+              <div class="event-num-badge">
+                <span class="lang-en">05</span>
+                <span class="lang-gu">૫</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/dinner.svg" alt="Jaan Agaman & Ponkhu">
+              </div>
+              <h3 class="event-title-main lang-en">Jaan Agaman &amp; Ponkhu</h3>
+              <div class="event-title-sub lang-en">Grand Baraat Welcome Ritual</div>
+              <h3 class="event-title-main lang-gu">જાન આગમન અને પોંખણું</h3>
+              <div class="event-title-sub lang-gu">વરરાજાનું શાહી સ્વાગત અને સામૈયું</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 17th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૭ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 09:30 AM Morning</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૯:૩૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Warm welcome of Divyang's Baraat with traditional Ponkhu aarti, flower showers &amp; festive refreshments.</p>
+              <p class="event-desc lang-gu">દિવ્યાંગની જાનનું પુષ્પવર્ષા, મંગળ પોંખણા અને પરંપરાગત વિધિ સાથે ભાવભર્યું સ્વાગત.</p>
+              <div class="event-location-pill">
+                <span class="lang-en">📍 Junagadh, Gujarat (362001)</span>
+                <span class="lang-gu">📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
+              </div>
+            </div>
+
+            <!-- Bride 6. Hast Melap, Kanyadaan & Vidai -->
+            <div class="event-card" data-day="17" style="border: 1.5px solid var(--gold-primary);">
+              <div class="event-num-badge" style="background: linear-gradient(135deg, #47634f, #2f4536); color: #fff;">
+                <span class="lang-en">06</span>
+                <span class="lang-gu">૬</span>
+              </div>
+              <div class="event-icon-box">
+                <img src="assets/images/wedding.svg" alt="Hast Melap & Vidai">
+              </div>
+              <h3 class="event-title-main lang-en">Hast Melap &amp; Vidai</h3>
+              <div class="event-title-sub lang-en">Kanyadaan, Feras &amp; Farewell</div>
+              <h3 class="event-title-main lang-gu">હસ્ત મેળાપ અને વિદાય</h3>
+              <div class="event-title-sub lang-gu">કન્યાદાન, મંગલ ફેરા અને વિદાય</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 17th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૭ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Wedding Lunch:</strong> 12:30 PM Noon</span>
+                  <span class="lang-gu"><strong>શુભ ભોજન:</strong> બપોરે ૧૨:૩૦ કલાકે</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
+                  <span class="lang-en"><strong>Farewell Vidai:</strong> 04:00 PM</span>
+                  <span class="lang-gu"><strong>વિદાય સમારંભ:</strong> સાંજે ૦૪:૦૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Sacred Kanyadaan, Hast Melap &amp; 4 holy vows around the sacred fire, followed by emotional Vidai blessings.</p>
+              <p class="event-desc lang-gu">પવિત્ર કન્યાદાન, હસ્ત મેળાપ, સપ્તપદીના વચનો અને અવનીની ભાવસભર કન્યા વિદાય.</p>
+              <div class="event-location-pill" style="background: rgba(71, 99, 79, 0.14); font-weight: 600;">
+                <span class="lang-en">📍 Junagadh, Gujarat (362001)</span>
+                <span class="lang-gu">📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
+              </div>
+            </div>
+
           </div>
-
-          <!-- 3. Gotido Ceremony -->
-          <div class="event-card" data-day="16">
-            <div class="event-num-badge">
-              <span class="lang-en">03</span>
-              <span class="lang-gu">૩</span>
-            </div>
-            <div class="event-icon-box">
-              <img src="assets/images/gotido.svg" alt="Gotido Ceremony">
-            </div>
-            <h3 class="event-title-main lang-en">Gotido &amp; Mameru</h3>
-            <div class="event-title-sub lang-en">Auspicious Welcoming Ritual</div>
-            <h3 class="event-title-main lang-gu">ગોતિડો ઉત્સવ</h3>
-            <div class="event-title-sub lang-gu">મોસાળ પક્ષ સ્વાગત અને દીપ પૂજન</div>
-            <ul class="event-info-list">
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
-                <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 16 14"/></svg>
-                <span class="lang-en"><strong>Time:</strong> 05:00 PM Evening</span>
-                <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૫:૦૦ કલાકે</span>
-              </li>
-            </ul>
-            <p class="event-desc lang-en">Sacred ceremonial lamps, welcoming of maternal family, and joyful folk celebrations.</p>
-            <p class="event-desc lang-gu">શુભ દીપાવલી શૈલીમાં ગરબો અને મોસાળું વધાવીને સ્નેહમિલનની ભવ્ય ઉજવણી.</p>
-            <div class="event-location-pill">
-              <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
-              <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
-            </div>
-          </div>
-
-          <!-- 4. Royal Dinner -->
-          <div class="event-card" data-day="16">
-            <div class="event-num-badge">
-              <span class="lang-en">04</span>
-              <span class="lang-gu">૪</span>
-            </div>
-            <div class="event-icon-box">
-              <img src="assets/images/dinner.svg" alt="Royal Dinner">
-            </div>
-            <h3 class="event-title-main lang-en">Preeti Bhojan</h3>
-            <div class="event-title-sub lang-en">Grand Evening Banquet</div>
-            <h3 class="event-title-main lang-gu">શુભ પ્રીતિ ભોજન</h3>
-            <div class="event-title-sub lang-gu">સાંજનું મિષ્ટાન અને ભોજન સમારંભ</div>
-            <ul class="event-info-list">
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
-                <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span class="lang-en"><strong>Time:</strong> 07:30 PM Evening</span>
-                <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૭:૩૦ કલાકે</span>
-              </li>
-            </ul>
-            <p class="event-desc lang-en">A lavish royal feast of sweets, savories, and traditional Kathiyawadi flavors.</p>
-            <p class="event-desc lang-gu">શુદ્ધ ઘીના કંસાર, પરંપરાગત મિષ્ટાન્ન અને કાઠિયાવાડી સ્વાદિષ્ટ વાનગીઓનો થાળ.</p>
-            <div class="event-location-pill">
-              <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
-              <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
-            </div>
-          </div>
-
-          <!-- 5. Dandiya Raas Night -->
-          <div class="event-card" data-day="16">
-            <div class="event-num-badge">
-              <span class="lang-en">05</span>
-              <span class="lang-gu">૫</span>
-            </div>
-            <div class="event-icon-box">
-              <img src="assets/images/dandiya.svg" alt="Dandiya Raas Night">
-            </div>
-            <h3 class="event-title-main lang-en">Dandiya Raas Night</h3>
-            <div class="event-title-sub lang-en">Garba &amp; Dandiya Beats</div>
-            <h3 class="event-title-main lang-gu">દાંડિયા નાઈટ</h3>
-            <div class="event-title-sub lang-gu">મહારાસ અને ગરબા ઉત્સવ</div>
-            <ul class="event-info-list">
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
-                <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span class="lang-en"><strong>Time:</strong> 11:00 PM till Late Night</span>
-                <span class="lang-gu"><strong>સમય:</strong> રાત્રે ૧૧:૦૦ કલાકે</span>
-              </li>
-            </ul>
-            <p class="event-desc lang-en">Celebrate under the stars with rhythmic Dandiya beats and vibrant music.</p>
-            <p class="event-desc lang-gu">ઢોલના તાલે અને દાંડિયાના ખખડાટે ગુજરાતના રંગે રંગાવાનો મંગલ પ્રસંગ.</p>
-            <div class="event-location-pill">
-              <span class="lang-en">📍 Satapar Village, Jamjodhpur (360531)</span>
-              <span class="lang-gu">📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)</span>
-            </div>
-          </div>
-
-          <!-- 6. The Grand Wedding Day (17th Jan) -->
-          <div class="event-card" data-day="17" style="border: 1.5px solid var(--gold-primary);">
-            <div class="event-num-badge" style="background: linear-gradient(135deg, #e11d48, #881337); color: #fff;">
-              <span class="lang-en">06</span>
-              <span class="lang-gu">૬</span>
-            </div>
-            <div class="event-icon-box">
-              <img src="assets/images/wedding.svg" alt="Hast Melap & Mangal Fera">
-            </div>
-            <h3 class="event-title-main lang-en">The Wedding Ceremony</h3>
-            <div class="event-title-sub lang-en">Hast Melap &amp; Sacred Feras</div>
-            <h3 class="event-title-main lang-gu">શુભ લગ્ન સમારંભ</h3>
-            <div class="event-title-sub lang-gu">હસ્ત મેળાપ, મંગલ ફેરા અને વિદાય</div>
-            <ul class="event-info-list">
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                <span class="lang-en"><strong>Date:</strong> 17th Jan 2027</span>
-                <span class="lang-gu"><strong>તારીખ:</strong> ૧૭ જાન્યુઆરી ૨૦૨૭</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span class="lang-en"><strong>Rituals:</strong> Hast Melap &amp; 4 Sacred Vows</span>
-                <span class="lang-gu"><strong>વિધિ:</strong> હસ્ત મેળાપ અને ૪ મંગલ ફેરા</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span class="lang-en"><strong>Wedding Lunch:</strong> 12:30 PM Noon</span>
-                <span class="lang-gu"><strong>શુભ ભોજન:</strong> બપોરે ૧૨:૩૦ કલાકે</span>
-              </li>
-              <li class="event-info-item">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46L16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>
-                <span class="lang-en"><strong>Farewell Vidai:</strong> 04:00 PM</span>
-                <span class="lang-gu"><strong>વિદાય સમારંભ:</strong> સાંજે ૦૪:૦૦ કલાકે</span>
-              </li>
-            </ul>
-            <p class="event-desc lang-en">Taking eternal vows around the sacred fire, followed by the heartfelt blessings of Vidai.</p>
-            <p class="event-desc lang-gu">અગ્નિદેવની સાક્ષીએ સપ્તપદીના વચનો અને ભાવસભર કન્યા વિદાય.</p>
-            <div class="event-location-pill" style="background: rgba(225, 29, 72, 0.15); font-weight: 600;">
-              <span class="lang-en">📍 Junagadh, Gujarat (362001)</span>
-              <span class="lang-gu">📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)</span>
-            </div>
-          </div>
-
         </div>
       </div>
     </div>
@@ -612,11 +835,11 @@
           <div class="venue-event-list">
             <span class="lang-en">
               <strong>Events Celebrated Here:</strong><br>
-              All 16th &amp; 17th January Ceremonies • Mandap Ropan • Haldi • Preeti Bhojan • Dandiya Night • Grand Wedding Ceremony (Hast Melap, Lunch &amp; Vidai)
+              Mandap Mahurat (9:00 AM) • Mehendi &amp; Pithi (11:30 AM) • Mameru &amp; Mosalu (4:30 PM) • Sangeet &amp; Garba (7:30 PM) • Jaan Agaman, Hast Melap &amp; Vidai (17th Jan)
             </span>
             <span class="lang-gu">
               <strong>જૂનાગઢ ખાતેના પ્રસંગો:</strong><br>
-              માંડવ રોપણ, પીઠી રસમ, ગોતિડો, પ્રીતિ ભોજન, રાસ ગરબા અને ૧૭ જાન્યુઆરીએ શુભ લગ્ન સમારંભ (હસ્તમેળાપ, ભોજન અને વિદાય)
+              માંડવા મુહૂર્ત (સવારે ૯:૦૦) • મહેંદી અને પીઠી (સવારે ૧૧:૩૦) • મામેરું અને મોસાળું (સાંજે ૪:૩૦) • સંગીત અને ગરબા (સાંજે ૭:૩૦) • ૧૭ જાન્યુઆરીએ જાન આગમન, હસ્ત મેળાપ અને વિદાય
             </span>
           </div>
           <div class="venue-actions">
@@ -863,7 +1086,7 @@
        ====================================================================== -->
   <footer class="site-footer">
     <div class="container">
-      <img src="assets/images/ad-logo.svg" alt="AD Crest" class="footer-crest">
+      <img src="assets/images/ad-full-logo.png" alt="AD Crest" class="footer-crest">
       <h3 class="footer-couple-names">
         <span class="lang-en">Avani &amp; Divyang</span>
         <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 42px;">અવની અને દિવ્યાંગ</span>
@@ -890,11 +1113,11 @@
   </footer>
 
   <!-- Scripts with cache busting to guarantee immediate mobile browser reload -->
-  <script src="js/confetti.js?v=2.2"></script>
-  <script src="js/envelope.js?v=2.2"></script>
-  <script src="js/scratch.js?v=2.2"></script>
-  <script src="js/tracker.js?v=2.2"></script>
-  <script src="js/main.js?v=2.2"></script>
-  <script src="js/blessings.js?v=2.2"></script>
+  <script src="js/confetti.js?v=2.3"></script>
+  <script src="js/envelope.js?v=2.3"></script>
+  <script src="js/scratch.js?v=2.3"></script>
+  <script src="js/tracker.js?v=2.3"></script>
+  <script src="js/main.js?v=2.3"></script>
+  <script src="js/blessings.js?v=2.3"></script>
 </body>
 </html>

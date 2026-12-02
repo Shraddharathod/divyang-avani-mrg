@@ -6,7 +6,7 @@
   position: fixed;
   inset: 0;
   z-index: 99999;
-  background: radial-gradient(circle at center, #24141e 0%, #12070d 60%, #050204 100%);
+  background: radial-gradient(circle at center, #3b262d 0%, #24161a 60%, #140c0f 100%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -20,23 +20,23 @@
   pointer-events: none;
 }
 
-/* Floating Stardust Sparkles */
+/* Subtle Ambient Stardust */
 .envelope-stars {
   position: absolute;
   inset: 0;
   pointer-events: none;
   background-image: 
-    radial-gradient(2px 2px at 20px 30px, #ffd700, rgba(0,0,0,0)),
-    radial-gradient(2px 2px at 40px 70px, #ffffff, rgba(0,0,0,0)),
-    radial-gradient(1px 1px at 90px 40px, #ffdf73, rgba(0,0,0,0)),
-    radial-gradient(2px 2px at 160px 120px, #ffeaa7, rgba(0,0,0,0)),
-    radial-gradient(1.5px 1.5px at 230px 290px, #ffd700, rgba(0,0,0,0)),
-    radial-gradient(2px 2px at 300px 180px, #ffffff, rgba(0,0,0,0)),
-    radial-gradient(2px 2px at 380px 240px, #ffc048, rgba(0,0,0,0));
+    radial-gradient(1.5px 1.5px at 20px 30px, #e7e4dc, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 40px 70px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 90px 40px, #d6c3b3, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 160px 120px, #f2e8df, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 230px 290px, #e7e4dc, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 300px 180px, #ffffff, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 380px 240px, #d6a4a9, rgba(0,0,0,0));
   background-repeat: repeat;
   background-size: 400px 400px;
-  animation: starFloat 25s linear infinite;
-  opacity: 0.65;
+  animation: starFloat 28s linear infinite;
+  opacity: 0.45;
 }
 
 @keyframes starFloat {
@@ -71,12 +71,12 @@
   position: relative;
   width: 100%;
   height: 100%;
-  background: linear-gradient(145deg, #8a3f48, #4e1a22);
+  background: linear-gradient(145deg, #6e353f, #491d25);
   border-radius: 14px;
   box-shadow: 
     0 25px 50px -12px rgba(0, 0, 0, 0.75),
-    0 0 30px rgba(216, 159, 163, 0.35),
-    inset 0 0 0 2px rgba(202, 168, 122, 0.4);
+    0 0 30px rgba(214, 164, 169, 0.28),
+    inset 0 0 0 1.5px rgba(231, 228, 220, 0.25);
   transform-style: preserve-3d;
   transition: transform 0.6s ease;
 }
@@ -85,88 +85,95 @@
   transform: translateY(-5px);
   box-shadow: 
     0 30px 60px -12px rgba(0, 0, 0, 0.85),
-    0 0 45px rgba(216, 159, 163, 0.5),
-    inset 0 0 0 2px rgba(202, 168, 122, 0.7);
+    0 0 40px rgba(214, 164, 169, 0.42),
+    inset 0 0 0 1.5px rgba(231, 228, 220, 0.45);
 }
 
 .envelope::before {
   content: '';
   position: absolute;
-  inset: 8px;
-  border: 1px dashed rgba(253, 240, 166, 0.45);
+  inset: 9px;
+  border: 1px dashed rgba(247, 241, 232, 0.36);
   border-radius: 9px;
   pointer-events: none;
   z-index: 1;
 }
 
-/* Inside Card (Slides Up) */
+/* Inside Card (Hidden cleanly inside pocket until opened) */
 .card-slip {
   position: absolute;
   top: 15px;
   left: 20px;
   right: 20px;
   height: 280px;
-  background: linear-gradient(180deg, #fffdf8 0%, #fbf3e4 100%);
+  background: linear-gradient(180deg, #faf8f5 0%, #f4ede4 100%);
   border-radius: 10px;
-  border: 1.5px solid #c5922c;
+  border: 1.5px solid rgba(189, 161, 120, 0.5);
   box-shadow: 0 10px 25px rgba(0,0,0,0.25);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 24px 20px;
+  padding: 20px 18px;
   text-align: center;
   z-index: 2;
-  transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.8s;
+  opacity: 0;
+  transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.6s ease;
+}
+
+.envelope-wrapper.open .card-slip {
+  opacity: 1;
 }
 
 .card-slip .slip-shree {
   font-family: 'Cormorant Garamond', 'Noto Serif Gujarati', serif;
-  font-size: 15px;
-  color: #7b1d2c;
+  font-size: 13px;
+  color: #7a3e46;
   letter-spacing: 2px;
-  margin-bottom: 6px;
+  margin-bottom: 10px;
   font-weight: 700;
 }
 
 .card-slip .slip-crest {
-  width: 65px;
-  height: 65px;
-  margin-bottom: 8px;
+  width: 118px;
+  height: auto;
+  max-height: 110px;
+  object-fit: contain;
+  margin-bottom: 10px;
 }
 
 .card-slip .slip-names {
   font-family: 'Playfair Display', 'Cormorant Garamond', serif;
-  font-size: 32px;
+  font-size: 20px;
   font-weight: 600;
   color: #7a3e46;
-  letter-spacing: 1.5px;
-  line-height: 1.15;
+  letter-spacing: 1px;
+  line-height: 1.25;
   margin-bottom: 4px;
 }
 
 .card-slip .slip-fullnames {
   font-family: 'Cormorant Garamond', 'Noto Serif Gujarati', serif;
-  font-size: 15px;
-  color: #5c3516;
-  letter-spacing: 2px;
+  font-size: 13px;
+  color: #5c4b47;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   font-weight: 600;
 }
 
 .card-slip .slip-date {
   font-family: 'Cinzel', 'Noto Sans Gujarati', serif;
-  font-size: 14px;
-  color: #a67018;
+  font-size: 12px;
+  color: #7a3e46;
   font-weight: 700;
   letter-spacing: 2px;
-  border-top: 1px solid #e5d5be;
-  border-bottom: 1px solid #e5d5be;
-  padding: 4px 15px;
+  border-top: 1px solid rgba(189, 161, 120, 0.45);
+  border-bottom: 1px solid rgba(189, 161, 120, 0.45);
+  padding: 4px 14px;
 }
 
-/* Envelope Flaps */
+/* Envelope Flaps (Dusty Pastel Wine Harmony) */
 .pocket-bottom {
   position: absolute;
   bottom: 0;
@@ -175,7 +182,7 @@
   height: 0;
   border-left: 220px solid transparent;
   border-right: 220px solid transparent;
-  border-bottom: 180px solid #5c111e;
+  border-bottom: 180px solid #692e38;
   border-bottom-left-radius: 14px;
   border-bottom-right-radius: 14px;
   z-index: 3;
@@ -189,7 +196,7 @@
   height: 0;
   border-top: 160px solid transparent;
   border-bottom: 160px solid transparent;
-  border-left: 230px solid #6b1523;
+  border-left: 230px solid #763842;
   border-bottom-left-radius: 14px;
   z-index: 3;
 }
@@ -202,7 +209,7 @@
   height: 0;
   border-top: 160px solid transparent;
   border-bottom: 160px solid transparent;
-  border-right: 230px solid #671421;
+  border-right: 230px solid #70343e;
   border-bottom-right-radius: 14px;
   z-index: 3;
 }
@@ -210,83 +217,80 @@
 /* Top Flap */
 .flap-top {
   position: absolute;
-  top: 0;
-  left: 0;
+  top: 2px;
+  left: 6px;
   width: 0;
   height: 0;
-  border-left: 220px solid transparent;
-  border-right: 220px solid transparent;
-  border-top: 185px solid #821c2c;
-  border-top-left-radius: 14px;
-  border-top-right-radius: 14px;
+  border-left: 214px solid transparent;
+  border-right: 214px solid transparent;
+  border-top: 183px solid #8a4652;
   transform-origin: top center;
   transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1);
   z-index: 4;
 }
 
-/* Wax Seal with Gold AD Monogram */
+/* Front Cover Seal with Cream AD Monogram ONLY (No Name, No Date) */
 .wax-seal {
   position: absolute;
-  top: 145px;
+  top: 148px;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: 80px;
-  height: 80px;
+  width: 108px;
+  height: 108px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #fdf0a6, #c5922c 60%, #7a500b 100%);
+  background: radial-gradient(circle at 35% 30%, #241e1f, #141112 72%, #080607 100%);
   box-shadow: 
-    0 4px 18px rgba(0, 0, 0, 0.55),
-    0 0 25px rgba(229, 193, 88, 0.65),
-    inset 0 2px 4px rgba(255, 255, 255, 0.7),
-    inset 0 -2px 5px rgba(0, 0, 0, 0.4);
+    0 12px 28px rgba(0, 0, 0, 0.58),
+    0 0 26px rgba(245, 240, 232, 0.22),
+    inset 0 1px 3px rgba(255, 255, 255, 0.22);
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 2px solid #fef0a6;
+  border: 1.5px solid rgba(245, 240, 232, 0.58);
   z-index: 5;
   cursor: pointer;
   transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s;
 }
 
 .wax-seal:hover {
-  transform: translate(-50%, -50%) scale(1.1);
+  transform: translate(-50%, -50%) scale(1.08);
   box-shadow: 
-    0 6px 22px rgba(0, 0, 0, 0.6),
-    0 0 32px rgba(253, 240, 166, 0.9);
+    0 12px 30px rgba(0, 0, 0, 0.65),
+    0 0 32px rgba(245, 240, 232, 0.35);
 }
 
 .wax-seal-inner {
-  width: 64px;
-  height: 64px;
+  width: 90px;
+  height: 90px;
   border-radius: 50%;
-  border: 1.5px dashed #7a500b;
+  border: 1px solid rgba(245, 240, 232, 0.28);
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
+  padding: 12px;
 }
 
-.wax-seal-text {
-  font-family: 'Cinzel', 'Cormorant Garamond', serif;
-  font-size: 24px;
-  font-weight: 900;
-  color: #452b04;
-  text-shadow: 1px 1px 1px rgba(255, 255, 255, 0.5);
-  line-height: 1;
+.wax-seal-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: brightness(1.08);
 }
 
 .tap-reveal-hint {
   position: absolute;
-  bottom: -65px;
+  bottom: -62px;
   left: 50%;
   transform: translateX(-50%);
-  color: #fdf0a6;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 13px;
-  letter-spacing: 4px;
+  color: #f5f0e8;
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
   text-transform: uppercase;
   white-space: nowrap;
-  text-shadow: 0 0 12px rgba(253, 240, 166, 0.65);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -308,7 +312,7 @@
 .tap-reveal-hint svg {
   width: 20px;
   height: 20px;
-  fill: #fdf0a6;
+  fill: #e7e4dc;
 }
 
 .envelope-wrapper.open .flap-top {
@@ -336,47 +340,51 @@
   .pocket-bottom {
     border-left: 165px solid transparent;
     border-right: 165px solid transparent;
-    border-bottom: 140px solid #5c111e;
+    border-bottom: 140px solid #692e38;
   }
   .pocket-left {
     border-top: 120px solid transparent;
     border-bottom: 120px solid transparent;
-    border-left: 170px solid #6b1523;
+    border-left: 170px solid #763842;
   }
   .pocket-right {
     border-top: 120px solid transparent;
     border-bottom: 120px solid transparent;
-    border-right: 170px solid #671421;
+    border-right: 170px solid #70343e;
   }
   .flap-top {
-    border-left: 165px solid transparent;
-    border-right: 165px solid transparent;
-    border-top: 140px solid #821c2c;
+    top: 2px;
+    left: 6px;
+    border-left: 159px solid transparent;
+    border-right: 159px solid transparent;
+    border-top: 138px solid #8a4652;
   }
   .card-slip {
-    height: 210px;
-    padding: 16px 12px;
+    height: 215px;
+    padding: 14px 12px;
   }
   .card-slip .slip-crest {
-    width: 48px;
-    height: 48px;
+    width: 86px;
+    max-height: 78px;
   }
   .card-slip .slip-names {
-    font-size: 30px;
+    font-size: 16px;
   }
   .card-slip .slip-fullnames {
-    font-size: 12px;
+    font-size: 11px;
   }
   .wax-seal {
-    top: 115px;
-    width: 66px;
-    height: 66px;
+    top: 118px;
+    width: 84px;
+    height: 84px;
   }
   .wax-seal-inner {
-    width: 52px;
-    height: 52px;
+    width: 70px;
+    height: 70px;
+    padding: 10px;
   }
-  .wax-seal-text {
-    font-size: 20px;
+  .tap-reveal-hint {
+    font-size: 10.5px;
+    letter-spacing: 2px;
   }
 }

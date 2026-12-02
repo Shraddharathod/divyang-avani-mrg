@@ -31,54 +31,74 @@ document.addEventListener('DOMContentLoaded', () => {
       : `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
   }
 
-  // 3. ITINERARY CAROUSEL CONTROLS
-  const track = document.getElementById('itinerary-track');
-  const prevBtn = document.getElementById('carousel-prev');
-  const nextBtn = document.getElementById('carousel-next');
-
-  if (track && prevBtn && nextBtn) {
-    prevBtn.addEventListener('click', () => {
-      track.scrollBy({ left: -320, behavior: 'smooth' });
-    });
-    nextBtn.addEventListener('click', () => {
-      track.scrollBy({ left: 320, behavior: 'smooth' });
-    });
-  }
-
-  // 5. GROOM SIDE VS BRIDE SIDE TOGGLE
+  // 3. GROOM SIDE VS BRIDE SIDE SCHEDULE TOGGLE & DAY FILTER
   const sideBtns = document.querySelectorAll('.side-btn');
+  const scheduleGroom = document.getElementById('schedule-groom');
+  const scheduleBride = document.getElementById('schedule-bride');
+  const sideBanner = document.getElementById('schedule-side-banner');
+  const bannerEn = document.getElementById('banner-text-en');
+  const bannerGu = document.getElementById('banner-text-gu');
   const venueGroom = document.getElementById('venue-groom');
   const venueBride = document.getElementById('venue-bride');
+  const dayFilterBtns = document.querySelectorAll('.day-filter-btn');
+
+  let currentSide = 'groom';
+  let currentDayFilter = 'all';
 
   sideBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       sideBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-
-      const side = btn.dataset.side;
-      updateSideDisplay(side);
+      currentSide = btn.dataset.side || 'groom';
+      updateSideDisplay(currentSide);
     });
   });
 
-  function updateSideDisplay(side) {
-    const isGroom = side === 'groom';
-    const isGu = document.body.classList.contains('lang-mode-gu');
+  dayFilterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      dayFilterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentDayFilter = btn.dataset.dayFilter || 'all';
+      applyDayFilter(currentDayFilter);
+    });
+  });
 
-    // Update event card location pills for 16th Jan
-    document.querySelectorAll('.event-card[data-day="16"]').forEach(card => {
-      const locPill = card.querySelector('.event-location-pill');
-      if (locPill) {
-        if (isGu) {
-          locPill.innerHTML = isGroom 
-            ? '📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)' 
-            : '📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)';
-        } else {
-          locPill.innerHTML = isGroom 
-            ? '📍 Satapar Village, Jamjodhpur (360531)' 
-            : '📍 Junagadh, Gujarat (362001)';
-        }
+  function applyDayFilter(day) {
+    document.querySelectorAll('.schedule-pane .event-card').forEach(card => {
+      if (day === 'all' || card.dataset.day === day) {
+        card.classList.remove('hidden-by-day');
+      } else {
+        card.classList.add('hidden-by-day');
       }
     });
+  }
+
+  function updateSideDisplay(side) {
+    const isGroom = side === 'groom';
+
+    if (scheduleGroom && scheduleBride) {
+      if (isGroom) {
+        scheduleBride.classList.remove('active');
+        scheduleGroom.classList.add('active');
+      } else {
+        scheduleGroom.classList.remove('active');
+        scheduleBride.classList.add('active');
+      }
+    }
+
+    if (sideBanner) {
+      sideBanner.classList.toggle('bride-mode', !isGroom);
+    }
+    if (bannerEn) {
+      bannerEn.innerHTML = isGroom
+        ? "🤵 Groom's Schedule • Satapar (16 Jan) &amp; Jaan to Junagadh (17 Jan)"
+        : "👰 Bride's Schedule • Avani Makwana Celebrations at Junagadh (16 &amp; 17 Jan)";
+    }
+    if (bannerGu) {
+      bannerGu.innerHTML = isGroom
+        ? "🤵 વર પક્ષ સમયાવલી • સતાપર (૧૬ જાન્યુ.) અને જાન જૂનાગઢ (૧૭ જાન્યુ.)"
+        : "👰 કન્યા પક્ષ સમયાવલી • જૂનાગઢ ખાતેના શુભ પ્રસંગો (૧૬ અને ૧૭ જાન્યુ.)";
+    }
 
     if (venueGroom && venueBride) {
       if (isGroom) {
@@ -89,7 +109,11 @@ document.addEventListener('DOMContentLoaded', () => {
         venueGroom.style.borderColor = 'var(--card-border)';
       }
     }
+
+    applyDayFilter(currentDayFilter);
   }
+
+  updateSideDisplay(currentSide);
 
   // 6. GALLERY LIGHTBOX MODAL
   const galleryItems = document.querySelectorAll('.gallery-item');
@@ -150,26 +174,6 @@ window.setLanguage = function(lang) {
     if (btnGu) btnGu.classList.remove('active');
     localStorage.setItem('wedding_lang', 'en');
   }
-
-  // Update side filter active label and location pills
-  const activeSideBtn = document.querySelector('.side-btn.active');
-  const currentSide = activeSideBtn ? activeSideBtn.dataset.side : 'groom';
-  const isGu = lang === 'gu';
-
-  document.querySelectorAll('.event-card[data-day="16"]').forEach(card => {
-    const locPill = card.querySelector('.event-location-pill');
-    if (locPill) {
-      if (isGu) {
-        locPill.innerHTML = currentSide === 'groom' 
-          ? '📍 સતાપર ગામ, જામજોધપુર (૩૬૦૫૩૧)' 
-          : '📍 જૂનાગઢ, ગુજરાત (૩૬૨૦૦૧)';
-      } else {
-        locPill.innerHTML = currentSide === 'groom' 
-          ? '📍 Satapar Village, Jamjodhpur (360531)' 
-          : '📍 Junagadh, Gujarat (362001)';
-      }
-    }
-  });
 
   // Re-render countdown digits if available
   if (typeof window.renderCountdown === 'function') {

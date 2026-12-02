@@ -138,13 +138,14 @@ body::before {
 .nav-monogram {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   text-decoration: none;
   color: var(--royal-wine);
   font-family: var(--font-royal);
   font-size: 19px;
   font-weight: 700;
   letter-spacing: 2px;
+  flex-shrink: 0;
 }
 
 body.dark-mode .nav-monogram {
@@ -152,8 +153,15 @@ body.dark-mode .nav-monogram {
 }
 
 .nav-monogram-icon {
-  width: 36px;
-  height: 36px;
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+body.dark-mode .nav-monogram-icon {
+  filter: brightness(0) invert(0.92);
 }
 
 .nav-controls {
@@ -264,30 +272,37 @@ body.dark-mode .shree-ganesh-text {
   margin-right: auto;
 }
 
-/* Custom AD Monogram Presentation */
+/* Custom Whole AD Logo Presentation */
 .ad-crest-wrapper {
-  margin: 22px auto;
-  width: 180px;
-  height: 180px;
+  margin: 26px auto 22px;
+  width: 245px;
+  max-width: 72vw;
+  height: auto;
   position: relative;
   cursor: pointer;
   animation: zoomGlow 1.2s ease-out;
 }
 
 @keyframes zoomGlow {
-  0% { transform: scale(0.8); opacity: 0; }
+  0% { transform: scale(0.86); opacity: 0; }
   100% { transform: scale(1); opacity: 1; }
 }
 
 .ad-crest-img {
   width: 100%;
-  height: 100%;
-  filter: drop-shadow(0 8px 24px rgba(197, 146, 44, 0.38));
-  transition: transform 0.5s ease;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(43, 34, 32, 0.08));
+  transition: transform 0.5s ease, filter 0.35s ease;
+}
+
+body.dark-mode .ad-crest-img {
+  filter: brightness(0) invert(0.92) drop-shadow(0 8px 22px rgba(0, 0, 0, 0.45));
 }
 
 .ad-crest-wrapper:hover .ad-crest-img {
-  transform: scale(1.05) rotate(1.5deg);
+  transform: scale(1.04);
 }
 
 /* Couple Names & Grand Title */
@@ -466,50 +481,74 @@ body.dark-mode .wedding-main-date-badge .date-day {
 }
 
 /* ==========================================================================
-   SIDE SELECTOR TABS (GROOM SIDE VS BRIDE SIDE)
+   SIDE SELECTOR TABS (GROOM SIDE VS BRIDE SIDE - MOBILE & DESKTOP RESPONSIVE)
    ========================================================================== */
 .side-selector-container {
   display: flex;
   justify-content: center;
-  margin: 40px auto 20px;
+  margin: 40px auto 12px;
+  width: 100%;
 }
 
 .side-toggle-pill {
   background: var(--bg-card);
   border: 1.5px solid var(--card-border);
-  border-radius: 40px;
-  padding: 5px;
-  display: inline-flex;
+  border-radius: 50px;
+  padding: 6px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 6px;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  width: 100%;
+  max-width: 560px;
+  box-shadow: 0 10px 28px rgba(43, 34, 32, 0.06);
 }
 
 .side-btn {
   border: none;
   background: transparent;
-  padding: 10px 24px;
-  border-radius: 30px;
+  padding: 11px 16px;
+  border-radius: 40px;
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: 13.5px;
   font-weight: 600;
   color: var(--text-muted);
   cursor: pointer;
-  transition: all 0.3s ease;
-  display: inline-flex;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  text-align: center;
+  gap: 2px;
+  line-height: 1.25;
+}
+
+.side-btn .side-btn-sub {
+  font-size: 11px;
+  font-weight: 500;
+  opacity: 0.78;
+  letter-spacing: 0.3px;
 }
 
 .side-btn.active {
   background: linear-gradient(135deg, var(--royal-wine), var(--royal-wine-dark));
   color: #fff;
-  box-shadow: 0 4px 15px rgba(92, 17, 30, 0.35);
+  box-shadow: 0 6px 18px rgba(122, 62, 70, 0.28);
+}
+
+.side-btn.active .side-btn-sub {
+  opacity: 0.92;
+  color: rgba(255, 255, 255, 0.9);
 }
 
 body.dark-mode .side-btn.active {
   background: var(--gold-gradient);
   color: #261601;
   box-shadow: 0 4px 15px rgba(197, 146, 44, 0.4);
+}
+
+body.dark-mode .side-btn.active .side-btn-sub {
+  color: #3a2304;
 }
 
 /* ==========================================================================
@@ -570,61 +609,118 @@ body.dark-mode .section-main-title {
 }
 
 /* ==========================================================================
-   CEREMONY ITINERARY CAROUSEL & CARDS
+   CEREMONY ITINERARY SCHEDULE GRID (DISTINCT GROOM & BRIDE SCHEDULES)
    ========================================================================== */
 .itinerary-carousel-container {
   position: relative;
-  max-width: 980px;
+  max-width: 1060px;
   margin: 0 auto;
 }
 
-.carousel-nav-arrows {
-  display: flex;
-  justify-content: flex-end;
-  gap: 10px;
-  margin-bottom: 16px;
-}
-
-.carousel-btn {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  border: 1.5px solid var(--gold-primary);
-  background: var(--bg-card);
-  color: var(--text-main);
-  cursor: pointer;
+.schedule-controls-bar {
   display: flex;
   align-items: center;
-  justify-content: center;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
 }
 
-.carousel-btn:hover {
-  background: var(--gold-primary);
+.schedule-side-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--pastel-rose-light);
+  border: 1px solid rgba(122, 62, 70, 0.2);
+  color: var(--royal-wine);
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+body.dark-mode .schedule-side-banner {
+  background: rgba(216, 159, 163, 0.14);
+  border-color: rgba(216, 159, 163, 0.3);
+  color: var(--gold-light);
+}
+
+.schedule-side-banner.bride-mode {
+  background: var(--pastel-sage-light);
+  border-color: rgba(71, 99, 79, 0.25);
+  color: var(--pastel-sage-deep);
+}
+
+body.dark-mode .schedule-side-banner.bride-mode {
+  background: rgba(143, 168, 150, 0.16);
+  border-color: rgba(143, 168, 150, 0.35);
+  color: #d6e7db;
+}
+
+.day-filter-bar {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--card-border);
+  border-radius: 30px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.day-filter-btn {
+  border: none;
+  background: transparent;
+  padding: 7px 14px;
+  border-radius: 24px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.day-filter-btn.active {
+  background: var(--royal-wine);
   color: #fff;
-  transform: scale(1.08);
+}
+
+body.dark-mode .day-filter-btn.active {
+  background: var(--gold-primary);
+  color: #241605;
+}
+
+.schedule-pane {
+  display: none;
+  animation: fadeSlideSchedule 0.45s ease-out;
+}
+
+.schedule-pane.active {
+  display: block;
+}
+
+@keyframes fadeSlideSchedule {
+  from {
+    opacity: 0.92;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .itinerary-track {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  padding: 15px 5px 30px;
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-.itinerary-track::-webkit-scrollbar {
-  display: none;
+  padding: 6px 0 20px;
 }
 
 /* 3D Ceremony Event Card */
 .event-card {
-  flex: 0 0 315px;
-  scroll-snap-align: start;
+  width: 100%;
   background: var(--bg-card);
   border-radius: 20px;
   padding: 26px 22px;
@@ -632,13 +728,17 @@ body.dark-mode .section-main-title {
   display: flex;
   flex-direction: column;
   position: relative;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
   overflow: hidden;
 }
 
+.event-card.hidden-by-day {
+  display: none;
+}
+
 .event-card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 25px 50px rgba(92, 17, 30, 0.16), 0 0 0 1.5px var(--gold-primary);
+  transform: translateY(-6px);
+  box-shadow: 0 22px 45px rgba(92, 17, 30, 0.12), 0 0 0 1.5px var(--gold-primary);
 }
 
 /* Gold Corner Accents on Card */
@@ -1049,10 +1149,17 @@ body.dark-mode .tahuko-title {
 }
 
 .footer-crest {
-  width: 95px;
-  height: 95px;
-  margin: 0 auto 16px;
+  width: 155px;
+  height: auto;
+  margin: 0 auto 18px;
   opacity: 0.95;
+  display: block;
+  object-fit: contain;
+  transition: filter 0.3s ease;
+}
+
+body.dark-mode .footer-crest {
+  filter: brightness(0) invert(0.92);
 }
 
 .footer-couple-names {
@@ -1089,22 +1196,47 @@ body.dark-mode .footer-couple-names {
 /* ==========================================================================
    MOBILE & RESPONSIVE BREAKPOINTS
    ========================================================================== */
+@media (max-width: 960px) {
+  .itinerary-track {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+}
+
 @media (max-width: 768px) {
   .hero-section {
     padding-top: 95px;
   }
   .couple-names-grand {
-    font-size: 60px;
+    font-size: 52px;
   }
   .couple-full-names {
-    font-size: 18px;
-    letter-spacing: 2.5px;
+    font-size: 17px;
+    letter-spacing: 2px;
   }
   .hero-portrait-img-box {
-    height: 380px;
+    height: 370px;
   }
   .section-main-title {
-    font-size: 32px;
+    font-size: 30px;
+  }
+  .schedule-controls-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .schedule-side-banner {
+    justify-content: center;
+    text-align: center;
+    font-size: 12.5px;
+    padding: 9px 14px;
+  }
+  .day-filter-bar {
+    justify-content: center;
+    width: 100%;
+  }
+  .day-filter-btn {
+    flex: 1;
+    text-align: center;
   }
   .venues-grid {
     grid-template-columns: 1fr;
@@ -1117,27 +1249,57 @@ body.dark-mode .footer-couple-names {
   }
 }
 
+@media (max-width: 600px) {
+  .itinerary-track {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .event-card {
+    padding: 22px 18px;
+  }
+  .footer-couple-names {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 480px) {
+  .nav-container {
+    padding: 8px 14px;
+  }
+  .nav-monogram-icon {
+    height: 32px;
+  }
+  .theme-btn {
+    width: 32px;
+    height: 32px;
+  }
   .couple-names-grand {
-    font-size: 48px;
+    font-size: 42px;
   }
   .ad-crest-wrapper {
-    width: 150px;
-    height: 150px;
+    width: 205px;
+  }
+  .side-toggle-pill {
+    padding: 4px;
+    gap: 4px;
+    border-radius: 32px;
+  }
+  .side-btn {
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+  .side-btn .side-btn-sub {
+    font-size: 10px;
   }
   .wedding-main-date-badge {
     padding: 8px 18px;
-  }
-  .event-card {
-    flex: 0 0 275px;
-    padding: 22px 18px;
   }
   .lang-switcher-group {
     padding: 2px;
   }
   .lang-link-btn {
-    font-size: 10px;
-    padding: 4px 8px;
+    font-size: 10.5px;
+    padding: 4px 9px;
   }
 }
 
