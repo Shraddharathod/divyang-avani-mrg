@@ -272,11 +272,11 @@ body.dark-mode .shree-ganesh-text {
   margin-right: auto;
 }
 
-/* Custom Whole AD Logo Presentation */
+/* Custom AD Monogram Logo Presentation */
 .ad-crest-wrapper {
-  margin: 26px auto 22px;
-  width: 245px;
-  max-width: 72vw;
+  margin: 22px auto 18px;
+  width: 175px;
+  max-width: 55vw;
   height: auto;
   position: relative;
   cursor: pointer;
@@ -1149,7 +1149,7 @@ body.dark-mode .tahuko-title {
 }
 
 .footer-crest {
-  width: 155px;
+  width: 105px;
   height: auto;
   margin: 0 auto 18px;
   opacity: 0.95;
@@ -1277,7 +1277,7 @@ body.dark-mode .footer-couple-names {
     font-size: 42px;
   }
   .ad-crest-wrapper {
-    width: 205px;
+    width: 148px;
   }
   .side-toggle-pill {
     padding: 4px;

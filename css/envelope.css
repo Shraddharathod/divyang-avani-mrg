@@ -135,11 +135,11 @@
 }
 
 .card-slip .slip-crest {
-  width: 118px;
+  width: 84px;
   height: auto;
-  max-height: 110px;
+  max-height: 84px;
   object-fit: contain;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .card-slip .slip-names {
@@ -364,8 +364,8 @@
     padding: 14px 12px;
   }
   .card-slip .slip-crest {
-    width: 86px;
-    max-height: 78px;
+    width: 68px;
+    max-height: 68px;
   }
   .card-slip .slip-names {
     font-size: 16px;
