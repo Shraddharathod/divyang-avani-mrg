@@ -8,26 +8,64 @@
   <link rel="icon" type="image/png" href="assets/images/ad-logo-transparent.png">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=2.9">
-  <link rel="stylesheet" href="css/envelope.css?v=2.9">
-  <link rel="stylesheet" href="css/scratch.css?v=2.9">
+  <link rel="stylesheet" href="css/style.css?v=3.0">
+  <link rel="stylesheet" href="css/envelope.css?v=3.0">
+  <link rel="stylesheet" href="css/scratch.css?v=3.0">
 </head>
 <body>
 
   <!-- ======================================================================
-       3D ENVELOPE OPENING EXPERIENCE (MINIMAL LUXURY EDITORIAL COVER)
+       3D ENVELOPE OPENING EXPERIENCE (LUXURY ROYAL DESIGNER COVER)
        ====================================================================== -->
   <div id="envelope-modal" class="envelope-modal">
     <div class="envelope-stars"></div>
+
+    <!-- Subtle Soft Mandala Glow & Royal Jharokha Arch Backdrop -->
+    <svg class="cover-mandala-bg" viewBox="0 0 800 800" aria-hidden="true">
+      <defs>
+        <radialGradient id="mandalaFade" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="rgba(232, 210, 174, 0.16)"/>
+          <stop offset="65%" stop-color="rgba(232, 210, 174, 0.05)"/>
+          <stop offset="100%" stop-color="rgba(232, 210, 174, 0)"/>
+        </radialGradient>
+      </defs>
+      <circle cx="400" cy="400" r="370" fill="url(#mandalaFade)"/>
+      <g fill="none" stroke="rgba(232, 210, 174, 0.14)" stroke-width="1">
+        <circle cx="400" cy="400" r="350" stroke-dasharray="4 6"/>
+        <circle cx="400" cy="400" r="310"/>
+        <circle cx="400" cy="400" r="270" stroke-dasharray="2 5"/>
+        <!-- 16 Symmetric Mandala Lotus Petals -->
+        <g transform="translate(400,400)">
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(22.5)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(45)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(67.5)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(90)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(112.5)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(135)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(157.5)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(180)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(202.5)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(225)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(247.5)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(270)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(292.5)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(315)"/>
+          <path d="M0,-350 C25,-300 25,-260 0,-220 C-25,-260 -25,-300 0,-350 Z" transform="rotate(337.5)"/>
+        </g>
+      </g>
+    </svg>
+
     <div class="cover-backdrop-frame" aria-hidden="true">
-      <span class="frame-corner tl">✦</span>
-      <span class="frame-corner tr">✦</span>
-      <span class="frame-corner bl">✦</span>
-      <span class="frame-corner br">✦</span>
+      <!-- Delicate Corner Scrollwork SVG Flourishes on Outer Frame -->
+      <svg class="frame-filigree tl" viewBox="0 0 60 60"><path d="M4,56 L4,12 Q4,4 12,4 L56,4 M10,42 Q10,10 42,10 M16,24 C20,16 28,16 32,20" fill="none" stroke="rgba(232,210,174,0.48)" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="14" r="2.2" fill="#e8d2ae"/></svg>
+      <svg class="frame-filigree tr" viewBox="0 0 60 60"><path d="M4,56 L4,12 Q4,4 12,4 L56,4 M10,42 Q10,10 42,10 M16,24 C20,16 28,16 32,20" fill="none" stroke="rgba(232,210,174,0.48)" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="14" r="2.2" fill="#e8d2ae"/></svg>
+      <svg class="frame-filigree bl" viewBox="0 0 60 60"><path d="M4,56 L4,12 Q4,4 12,4 L56,4 M10,42 Q10,10 42,10 M16,24 C20,16 28,16 32,20" fill="none" stroke="rgba(232,210,174,0.48)" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="14" r="2.2" fill="#e8d2ae"/></svg>
+      <svg class="frame-filigree br" viewBox="0 0 60 60"><path d="M4,56 L4,12 Q4,4 12,4 L56,4 M10,42 Q10,10 42,10 M16,24 C20,16 28,16 32,20" fill="none" stroke="rgba(232,210,174,0.48)" stroke-width="1.4" stroke-linecap="round"/><circle cx="14" cy="14" r="2.2" fill="#e8d2ae"/></svg>
     </div>
 
     <div class="envelope-stage">
-      <!-- Minimal Luxury Welcome Header -->
+      <!-- Royal Editorial Welcome Header -->
       <div class="cover-top-header">
         <div class="cover-eyebrow">
           <span class="cover-line"></span>
@@ -36,8 +74,8 @@
           <span class="cover-line"></span>
         </div>
         <h2 class="cover-welcome-title">
-          <span class="lang-en">Avani &amp; Divyang Heartily Welcome You</span>
-          <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">અવની અને દિવ્યાંગ આપનું હૃદયપૂર્વક સ્વાગત કરે છે</span>
+          <span class="lang-en">Avani &amp; Divyang <span class="cover-br-mob"></span>Heartily Welcome You</span>
+          <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">અવની અને દિવ્યાંગ <span class="cover-br-mob"></span>આપનું હૃદયપૂર્વક સ્વાગત કરે છે</span>
         </h2>
         <p class="cover-welcome-sub">
           <span class="lang-en">To share in the warmth, love &amp; joyful celebration of our new beginning</span>
@@ -47,24 +85,43 @@
 
       <div id="envelope-wrapper" class="envelope-wrapper">
         <div class="envelope">
-          <!-- Rounded Envelope Pockets Shell (Zero sharp corner overflow) -->
+          <!-- Rounded Envelope Pockets Shell -->
           <div class="envelope-shell">
             <div class="pocket-left"></div>
             <div class="pocket-right"></div>
             <div class="pocket-bottom"></div>
+            <div class="envelope-damask-overlay"></div>
 
-            <!-- Delicate Minimal Foil Seam & Corner Ornament SVG -->
+            <!-- Designer Champagne Foil Artwork (Visible on Pockets & Lower Frame) -->
             <svg class="envelope-ornament-svg" viewBox="0 0 440 310" preserveAspectRatio="none" aria-hidden="true">
-              <!-- Outer minimal inner border frame -->
-              <rect x="11" y="11" width="418" height="288" rx="10" fill="none" stroke="rgba(232, 210, 174, 0.28)" stroke-width="1"/>
-              <!-- Crisp champagne foil crease lines matching pocket geometry -->
-              <line x1="6" y1="304" x2="220" y2="128" stroke="rgba(232, 210, 174, 0.24)" stroke-width="1"/>
-              <line x1="434" y1="304" x2="220" y2="128" stroke="rgba(232, 210, 174, 0.24)" stroke-width="1"/>
-              <!-- Subtle corner filigree arcs -->
-              <path d="M 18 38 L 18 18 L 38 18" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
-              <path d="M 402 18 L 422 18 L 422 38" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
-              <path d="M 18 272 L 18 292 L 38 292" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
-              <path d="M 402 292 L 422 292 L 422 272" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
+              <defs>
+                <linearGradient id="foilGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f2e0bd" stop-opacity="0.72"/>
+                  <stop offset="50%" stop-color="#d5b277" stop-opacity="0.58"/>
+                  <stop offset="100%" stop-color="#f2e0bd" stop-opacity="0.72"/>
+                </linearGradient>
+              </defs>
+              <!-- Double Satin Inner Hairline Borders -->
+              <rect x="10" y="10" width="420" height="290" rx="11" fill="none" stroke="url(#foilGold)" stroke-width="1.2"/>
+              <rect x="15" y="15" width="410" height="280" rx="8" fill="none" stroke="rgba(232, 210, 174, 0.22)" stroke-width="0.8" stroke-dasharray="3 3"/>
+
+              <!-- Embossed Champagne Seam Trim on Pockets -->
+              <line x1="8" y1="302" x2="220" y2="130" stroke="url(#foilGold)" stroke-width="1.3"/>
+              <line x1="432" y1="302" x2="220" y2="130" stroke="url(#foilGold)" stroke-width="1.3"/>
+
+              <!-- Ornate Bottom-Left Paisley / Scroll Filigree -->
+              <path d="M 18 242 Q 18 292 68 292 M 18 256 C 28 256 34 268 28 278 C 38 272 52 276 54 292" fill="none" stroke="url(#foilGold)" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="27" cy="283" r="2.2" fill="#e8d2ae"/>
+              <circle cx="42" cy="285" r="1.4" fill="#e8d2ae"/>
+
+              <!-- Ornate Bottom-Right Paisley / Scroll Filigree -->
+              <path d="M 422 242 Q 422 292 372 292 M 422 256 C 412 256 406 268 412 278 C 402 272 388 276 386 292" fill="none" stroke="url(#foilGold)" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="413" cy="283" r="2.2" fill="#e8d2ae"/>
+              <circle cx="398" cy="285" r="1.4" fill="#e8d2ae"/>
+
+              <!-- Subtle Side Diamond Motifs -->
+              <polygon points="24,155 29,150 34,155 29,160" fill="none" stroke="url(#foilGold)" stroke-width="1"/>
+              <polygon points="406,155 411,150 416,155 411,160" fill="none" stroke="url(#foilGold)" stroke-width="1"/>
             </svg>
           </div>
           
@@ -89,29 +146,67 @@
             </div>
           </div>
 
-          <!-- Top Flap -->
-          <div class="flap-top"></div>
+          <!-- Top Flap with Intricate Royal Gold V-Border & Corner Filigree -->
+          <div class="flap-top">
+            <svg class="flap-ornament-svg" viewBox="0 0 440 190" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="flapFoil" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#f2e0bd" stop-opacity="0.75"/>
+                  <stop offset="50%" stop-color="#e5c58e" stop-opacity="0.95"/>
+                  <stop offset="100%" stop-color="#f2e0bd" stop-opacity="0.75"/>
+                </linearGradient>
+              </defs>
+              <!-- Outer V-Trim Edge Line -->
+              <polyline points="8,14 220,185 432,14" fill="none" stroke="url(#flapFoil)" stroke-width="1.6"/>
+              <!-- Inner Scallop Lace V-Line -->
+              <polyline points="22,18 220,174 418,18" fill="none" stroke="rgba(232, 210, 174, 0.36)" stroke-width="0.9" stroke-dasharray="3 3"/>
+              <!-- Top-Left & Top-Right Royal Corner Flourishes -->
+              <path d="M 18 52 L 18 18 Q 18 14 22 14 L 74 14 M 26 42 Q 26 22 52 22" fill="none" stroke="url(#flapFoil)" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="29" cy="24" r="2" fill="#f2e0bd"/>
+              <path d="M 422 52 L 422 18 Q 422 14 418 14 L 366 14 M 414 42 Q 414 22 388 22" fill="none" stroke="url(#flapFoil)" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="411" cy="24" r="2" fill="#f2e0bd"/>
+              <!-- Top Center Delicate Lotus Garland Crest Above Seal -->
+              <path d="M 164 26 Q 220 44 276 26" fill="none" stroke="rgba(232, 210, 174, 0.45)" stroke-width="1"/>
+              <path d="M 220 20 C 225 27 224 33 220 36 C 216 33 215 27 220 20 Z" fill="#e8d2ae" opacity="0.8"/>
+              <circle cx="204" cy="29" r="1.5" fill="#e8d2ae" opacity="0.7"/>
+              <circle cx="236" cy="29" r="1.5" fill="#e8d2ae" opacity="0.7"/>
+            </svg>
+          </div>
 
-          <!-- Front Cover Emblem: Transparent AD Crest -->
+          <!-- Front Cover Emblem: Royal Scalloped Mandala Frame + Transparent AD Crest -->
           <div id="wax-seal" class="wax-seal">
-            <div class="wax-seal-halo"></div>
+            <svg class="wax-seal-mandala-ring" viewBox="0 0 140 140" aria-hidden="true">
+              <circle cx="70" cy="70" r="65" fill="none" stroke="rgba(232, 210, 174, 0.45)" stroke-width="1" stroke-dasharray="2.5 3.5"/>
+              <g transform="translate(70,70)" fill="#e8d2ae" opacity="0.85">
+                <circle cx="0" cy="-65" r="2.2"/><circle cx="0" cy="65" r="2.2"/>
+                <circle cx="-65" cy="0" r="2.2"/><circle cx="65" cy="0" r="2.2"/>
+                <circle cx="46" cy="-46" r="1.6"/><circle cx="-46" cy="46" r="1.6"/>
+                <circle cx="-46" cy="-46" r="1.6"/><circle cx="46" cy="46" r="1.6"/>
+              </g>
+            </svg>
             <div class="wax-seal-inner">
               <img src="assets/images/ad-logo-transparent.png" alt="AD" class="wax-seal-logo">
             </div>
           </div>
 
-          <!-- Bottom Pocket Minimal Ornament Emblem -->
+          <!-- Lower Pocket Engraved Family Blessing Plate -->
           <div class="cover-pocket-mark" aria-hidden="true">
-            <span class="pocket-line"></span>
-            <span class="pocket-diamond">✦</span>
-            <span class="pocket-line"></span>
+            <div class="pocket-lotus-row">
+              <span class="pocket-line"></span>
+              <span class="pocket-diamond">🪷</span>
+              <span class="pocket-line"></span>
+            </div>
+            <div class="pocket-family-tag">
+              <span class="lang-en">MAKWANA &amp; RATHOD FAMILIES</span>
+              <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif; letter-spacing: 0.5px;">મકવાણા અને રાઠોડ પરિવાર</span>
+            </div>
           </div>
         </div>
 
-        <!-- Tap to reveal pulsing pill button -->
+        <!-- Tap to reveal inviting envelope CTA pill -->
         <div class="tap-reveal-hint">
-          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
-          <span class="lang-en">Tap to Reveal Invitation</span>
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <span class="lang-en">Tap to Open Invitation</span>
           <span class="lang-gu">કંકોતરી ખોલવા માટે ક્લિક કરો</span>
         </div>
       </div>
@@ -1423,11 +1518,11 @@
   </footer>
 
   <!-- Scripts with cache busting to guarantee immediate mobile browser reload -->
-  <script src="js/confetti.js?v=2.9"></script>
-  <script src="js/envelope.js?v=2.9"></script>
-  <script src="js/scratch.js?v=2.9"></script>
-  <script src="js/tracker.js?v=2.9"></script>
-  <script src="js/main.js?v=2.9"></script>
-  <script src="js/blessings.js?v=2.9"></script>
+  <script src="js/confetti.js?v=3.0"></script>
+  <script src="js/envelope.js?v=3.0"></script>
+  <script src="js/scratch.js?v=3.0"></script>
+  <script src="js/tracker.js?v=3.0"></script>
+  <script src="js/main.js?v=3.0"></script>
+  <script src="js/blessings.js?v=3.0"></script>
 </body>
 </html>
