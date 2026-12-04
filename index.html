@@ -8,61 +8,112 @@
   <link rel="icon" type="image/png" href="assets/images/ad-logo-transparent.png">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=2.8">
-  <link rel="stylesheet" href="css/envelope.css?v=2.8">
-  <link rel="stylesheet" href="css/scratch.css?v=2.8">
+  <link rel="stylesheet" href="css/style.css?v=2.9">
+  <link rel="stylesheet" href="css/envelope.css?v=2.9">
+  <link rel="stylesheet" href="css/scratch.css?v=2.9">
 </head>
 <body>
 
   <!-- ======================================================================
-       3D ENVELOPE OPENING EXPERIENCE (MODAL OVERLAY)
+       3D ENVELOPE OPENING EXPERIENCE (MINIMAL LUXURY EDITORIAL COVER)
        ====================================================================== -->
   <div id="envelope-modal" class="envelope-modal">
     <div class="envelope-stars"></div>
-    
-    <div id="envelope-wrapper" class="envelope-wrapper">
-      <div class="envelope">
-        <div class="pocket-left"></div>
-        <div class="pocket-right"></div>
-        <div class="pocket-bottom"></div>
-        
-        <!-- Inside Card that glides up -->
-        <div class="card-slip">
-          <div class="slip-shree groom-only-inv">
-            <span class="lang-en">|| Shree Ganeshay Namah ||</span>
-            <span class="lang-gu">॥ શ્રી ગણેશાય નમઃ ॥</span>
-          </div>
-          <div class="slip-shree bride-only-inv">
-            <span class="lang-en">|| Namo Buddhay ||</span>
-            <span class="lang-gu">॥ નમો બુદ્ધાય ॥</span>
-          </div>
-          <img src="assets/images/ad-logo-transparent.png" alt="AD Monogram" class="slip-crest">
-          <div class="slip-fullnames">
-            <span class="lang-en">Avani Makwana &amp; Divyang Rathod</span>
-            <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 13px;">અવની મકવાણા સંગાથે દિવ્યાંગ રાઠોડ</span>
-          </div>
-          <div class="slip-date">
-            <span class="lang-en">CORDIAL WEDDING INVITATION</span>
-            <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">સ્નેહભર્યું લગ્ન નિમંત્રણ</span>
-          </div>
-        </div>
+    <div class="cover-backdrop-frame" aria-hidden="true">
+      <span class="frame-corner tl">✦</span>
+      <span class="frame-corner tr">✦</span>
+      <span class="frame-corner bl">✦</span>
+      <span class="frame-corner br">✦</span>
+    </div>
 
-        <!-- Top Flap -->
-        <div class="flap-top"></div>
-
-        <!-- Front Cover Emblem: Transparent AD Crest (No Name, No Date) -->
-        <div id="wax-seal" class="wax-seal">
-          <div class="wax-seal-inner">
-            <img src="assets/images/ad-logo-transparent.png" alt="AD" class="wax-seal-logo">
-          </div>
+    <div class="envelope-stage">
+      <!-- Minimal Luxury Welcome Header -->
+      <div class="cover-top-header">
+        <div class="cover-eyebrow">
+          <span class="cover-line"></span>
+          <span class="lang-en">✦ &nbsp; Shubh Vivah Invitation &nbsp; ✦</span>
+          <span class="lang-gu">✦ &nbsp; શુભ લગ્ન નિમંત્રણ &nbsp; ✦</span>
+          <span class="cover-line"></span>
         </div>
+        <h2 class="cover-welcome-title">
+          <span class="lang-en">Avani &amp; Divyang Heartily Welcome You</span>
+          <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">અવની અને દિવ્યાંગ આપનું હૃદયપૂર્વક સ્વાગત કરે છે</span>
+        </h2>
+        <p class="cover-welcome-sub">
+          <span class="lang-en">To share in the warmth, love &amp; joyful celebration of our new beginning</span>
+          <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">અમારા જીવનના નવલા પ્રભાતની મંગલ ઉજવણીમાં આપની સ્નેહભરી ઉપસ્થિતિની પ્રતીક્ષામાં</span>
+        </p>
       </div>
 
-      <!-- Tap to reveal pulsing hint -->
-      <div class="tap-reveal-hint">
-        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
-        <span class="lang-en">Tap to Reveal Invitation</span>
-        <span class="lang-gu">કંકોતરી ખોલવા માટે ક્લિક કરો</span>
+      <div id="envelope-wrapper" class="envelope-wrapper">
+        <div class="envelope">
+          <!-- Rounded Envelope Pockets Shell (Zero sharp corner overflow) -->
+          <div class="envelope-shell">
+            <div class="pocket-left"></div>
+            <div class="pocket-right"></div>
+            <div class="pocket-bottom"></div>
+
+            <!-- Delicate Minimal Foil Seam & Corner Ornament SVG -->
+            <svg class="envelope-ornament-svg" viewBox="0 0 440 310" preserveAspectRatio="none" aria-hidden="true">
+              <!-- Outer minimal inner border frame -->
+              <rect x="11" y="11" width="418" height="288" rx="10" fill="none" stroke="rgba(232, 210, 174, 0.28)" stroke-width="1"/>
+              <!-- Crisp champagne foil crease lines matching pocket geometry -->
+              <line x1="6" y1="304" x2="220" y2="128" stroke="rgba(232, 210, 174, 0.24)" stroke-width="1"/>
+              <line x1="434" y1="304" x2="220" y2="128" stroke="rgba(232, 210, 174, 0.24)" stroke-width="1"/>
+              <!-- Subtle corner filigree arcs -->
+              <path d="M 18 38 L 18 18 L 38 18" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
+              <path d="M 402 18 L 422 18 L 422 38" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
+              <path d="M 18 272 L 18 292 L 38 292" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
+              <path d="M 402 292 L 422 292 L 422 272" fill="none" stroke="rgba(232, 210, 174, 0.65)" stroke-width="1.3"/>
+            </svg>
+          </div>
+          
+          <!-- Inside Card that glides up -->
+          <div class="card-slip">
+            <div class="slip-shree groom-only-inv">
+              <span class="lang-en">|| Shree Ganeshay Namah ||</span>
+              <span class="lang-gu">॥ શ્રી ગણેશાય નમઃ ॥</span>
+            </div>
+            <div class="slip-shree bride-only-inv">
+              <span class="lang-en">|| Namo Buddhay ||</span>
+              <span class="lang-gu">॥ નમો બુદ્ધાય ॥</span>
+            </div>
+            <img src="assets/images/ad-logo-transparent.png" alt="AD Monogram" class="slip-crest">
+            <div class="slip-fullnames">
+              <span class="lang-en">Avani Makwana &amp; Divyang Rathod</span>
+              <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 13px;">અવની મકવાણા સંગાથે દિવ્યાંગ રાઠોડ</span>
+            </div>
+            <div class="slip-date">
+              <span class="lang-en">CORDIAL WEDDING INVITATION</span>
+              <span class="lang-gu" style="font-family: 'Noto Serif Gujarati', serif;">સ્નેહભર્યું લગ્ન નિમંત્રણ</span>
+            </div>
+          </div>
+
+          <!-- Top Flap -->
+          <div class="flap-top"></div>
+
+          <!-- Front Cover Emblem: Transparent AD Crest -->
+          <div id="wax-seal" class="wax-seal">
+            <div class="wax-seal-halo"></div>
+            <div class="wax-seal-inner">
+              <img src="assets/images/ad-logo-transparent.png" alt="AD" class="wax-seal-logo">
+            </div>
+          </div>
+
+          <!-- Bottom Pocket Minimal Ornament Emblem -->
+          <div class="cover-pocket-mark" aria-hidden="true">
+            <span class="pocket-line"></span>
+            <span class="pocket-diamond">✦</span>
+            <span class="pocket-line"></span>
+          </div>
+        </div>
+
+        <!-- Tap to reveal pulsing pill button -->
+        <div class="tap-reveal-hint">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg>
+          <span class="lang-en">Tap to Reveal Invitation</span>
+          <span class="lang-gu">કંકોતરી ખોલવા માટે ક્લિક કરો</span>
+        </div>
       </div>
     </div>
   </div>
@@ -1372,11 +1423,11 @@
   </footer>
 
   <!-- Scripts with cache busting to guarantee immediate mobile browser reload -->
-  <script src="js/confetti.js?v=2.8"></script>
-  <script src="js/envelope.js?v=2.8"></script>
-  <script src="js/scratch.js?v=2.8"></script>
-  <script src="js/tracker.js?v=2.8"></script>
-  <script src="js/main.js?v=2.8"></script>
-  <script src="js/blessings.js?v=2.8"></script>
+  <script src="js/confetti.js?v=2.9"></script>
+  <script src="js/envelope.js?v=2.9"></script>
+  <script src="js/scratch.js?v=2.9"></script>
+  <script src="js/tracker.js?v=2.9"></script>
+  <script src="js/main.js?v=2.9"></script>
+  <script src="js/blessings.js?v=2.9"></script>
 </body>
 </html>
