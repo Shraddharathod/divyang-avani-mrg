@@ -355,33 +355,64 @@ body.dark-mode .couple-names-grand {
   text-shadow: 0 0 25px rgba(253, 240, 166, 0.35);
 }
 
-.couple-full-names {
+.couple-full-names,
+.couple-parents-line {
   font-family: var(--font-serif);
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: 2.5px;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  margin-bottom: 24px;
-}
-
-.couple-full-names.lang-gu {
-  font-family: var(--font-gujarati);
   font-size: 16.5px;
-  font-weight: 600;
-  letter-spacing: 0.4px;
-  text-transform: none;
-  color: var(--text-main);
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+  margin: 0 auto 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 12px;
+  max-width: 720px;
 }
 
-.couple-full-names span {
+.couple-parents-line strong {
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+body.dark-mode .couple-parents-line strong {
+  color: var(--gold-light);
+}
+
+.couple-full-names.lang-gu,
+.couple-parents-line.lang-gu {
+  font-family: var(--font-gujarati);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  text-transform: none;
+  color: var(--text-muted);
+}
+
+.couple-parents-line.lang-gu strong {
+  color: var(--royal-wine);
+  font-weight: 700;
+}
+
+body.dark-mode .couple-parents-line.lang-gu strong {
+  color: var(--gold-light);
+}
+
+.couple-full-names span,
+.couple-parents-line .parents-sep {
   color: var(--gold-primary);
   font-style: normal;
-  margin: 0 8px;
+  margin: 0 4px;
 }
 
-body.dark-mode .couple-full-names span {
+body.dark-mode .couple-full-names span,
+body.dark-mode .couple-parents-line .parents-sep {
   color: var(--gold-light);
+}
+
+body.lang-mode-gu .couple-parents-line.lang-gu {
+  display: flex !important;
 }
 
 .wedding-main-date-badge {
@@ -1524,13 +1555,23 @@ body.dark-mode .footer-couple-names {
   .couple-names-grand .lang-gu {
     font-size: 33px;
   }
-  .couple-full-names {
-    font-size: 11.5px;
-    letter-spacing: 0.8px;
+  .couple-full-names,
+  .couple-parents-line {
+    font-size: 13px;
+    letter-spacing: 0.4px;
+    gap: 4px 8px;
   }
-  .couple-full-names.lang-gu {
+  .couple-full-names.lang-gu,
+  .couple-parents-line.lang-gu {
     font-size: 13.5px;
     letter-spacing: 0.2px;
+  }
+  .couple-parents-line .parents-sep {
+    display: none;
+  }
+  .couple-parents-line {
+    flex-direction: column;
+    gap: 3px;
   }
   .ad-crest-wrapper {
     width: 185px;
@@ -1977,6 +2018,9 @@ body.dark-mode .btn-couple-tool.btn-accent {
 }
 .lang-en {
   display: block;
+}
+.couple-parents-line.lang-en {
+  display: flex;
 }
 span.lang-en, a.lang-en, strong.lang-en, em.lang-en {
   display: inline;
