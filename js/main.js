@@ -42,10 +42,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const venueBride = document.getElementById('venue-bride');
   const dayFilterBtns = document.querySelectorAll('.day-filter-btn');
 
-  let currentSide = 'groom';
+  const urlParams = new URLSearchParams(window.location.search);
+  let currentSide = urlParams.get('side') === 'bride' ? 'bride' : 'groom';
   let currentDayFilter = 'all';
 
   sideBtns.forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.side === currentSide);
     btn.addEventListener('click', () => {
       sideBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -76,6 +78,15 @@ document.addEventListener('DOMContentLoaded', () => {
   function updateSideDisplay(side) {
     const isGroom = side === 'groom';
 
+    // Switch top invocation (Shree Ganeshay Namah for Groom vs Namo Buddhay for Bride)
+    document.body.classList.toggle('side-mode-bride', !isGroom);
+
+    // If returning to Groom side while '15' day filter was active, reset to 'all'
+    if (isGroom && currentDayFilter === '15') {
+      currentDayFilter = 'all';
+      dayFilterBtns.forEach(b => b.classList.toggle('active', b.dataset.dayFilter === 'all'));
+    }
+
     if (scheduleGroom && scheduleBride) {
       if (isGroom) {
         scheduleBride.classList.remove('active');
@@ -91,13 +102,13 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (bannerEn) {
       bannerEn.innerHTML = isGroom
-        ? "🤵 Groom's Schedule • Satapar (16 Jan) &amp; Jaan to Junagadh (17 Jan)"
-        : "👰 Bride's Schedule • Avani Makwana Celebrations at Junagadh (16 &amp; 17 Jan)";
+        ? "🤵 Groom's Schedule • Satapar (16 Jan) &amp; Wedding at Junagadh (17 Jan)"
+        : "🪷 Bride's Schedule • Namo Buddhay • Junagadh (15, 16 &amp; 17 Jan)";
     }
     if (bannerGu) {
       bannerGu.innerHTML = isGroom
-        ? "🤵 વર પક્ષ સમયાવલી • સતાપર (૧૬ જાન્યુ.) અને જાન જૂનાગઢ (૧૭ જાન્યુ.)"
-        : "👰 કન્યા પક્ષ સમયાવલી • જૂનાગઢ ખાતેના શુભ પ્રસંગો (૧૬ અને ૧૭ જાન્યુ.)";
+        ? "🤵 વર પક્ષ સમયાવલી • સતાપર (૧૬ જાન્યુ.) અને શુભ લગ્ન જૂનાગઢ (૧૭ જાન્યુ.)"
+        : "🪷 કન્યા પક્ષ સમયાવલી • નમો બુદ્ધાય • જૂનાગઢ (૧૫, ૧૬ અને ૧૭ જાન્યુ.)";
     }
 
     if (venueGroom && venueBride) {

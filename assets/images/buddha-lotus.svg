@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" width="100%" height="100%">
+  <defs>
+    <linearGradient id="buddhaWine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94535c" />
+      <stop offset="50%" stop-color="#7a3e46" />
+      <stop offset="100%" stop-color="#4d2127" />
+    </linearGradient>
+    <linearGradient id="buddhaChampagne" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8b88a" />
+      <stop offset="100%" stop-color="#8c6434" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Sacred Halo Rings -->
+  <circle cx="120" cy="110" r="98" fill="none" stroke="url(#buddhaWine)" stroke-width="1.5" stroke-dasharray="3, 4" opacity="0.6"/>
+  <circle cx="120" cy="110" r="90" fill="none" stroke="url(#buddhaWine)" stroke-width="2" />
+
+  <!-- Eight-Spoked Dhammachakra (Sacred Dharma Wheel) -->
+  <g transform="translate(120, 102)" stroke="url(#buddhaWine)" fill="none" stroke-linecap="round">
+    <circle cx="0" cy="0" r="52" stroke-width="4.5" />
+    <circle cx="0" cy="0" r="44" stroke-width="1.5" opacity="0.7" />
+    <circle cx="0" cy="0" r="11" stroke-width="3.2" fill="url(#buddhaChampagne)" fill-opacity="0.22" />
+    <circle cx="0" cy="0" r="3.5" fill="url(#buddhaWine)" stroke="none" />
+
+    <!-- 8 Spokes -->
+    <line x1="0" y1="-11" x2="0" y2="-52" stroke-width="3" />
+    <line x1="0" y1="11" x2="0" y2="52" stroke-width="3" />
+    <line x1="-11" y1="0" x2="-52" y2="0" stroke-width="3" />
+    <line x1="11" y1="0" x2="52" y2="0" stroke-width="3" />
+    <line x1="7.8" y1="-7.8" x2="36.8" y2="-36.8" stroke-width="3" />
+    <line x1="-7.8" y1="7.8" x2="-36.8" y2="36.8" stroke-width="3" />
+    <line x1="-7.8" y1="-7.8" x2="-36.8" y2="-36.8" stroke-width="3" />
+    <line x1="7.8" y1="7.8" x2="36.8" y2="36.8" stroke-width="3" />
+
+    <!-- Finial Tips on Outer Rim -->
+    <circle cx="0" cy="-57" r="3.2" fill="url(#buddhaChampagne)" stroke="none" />
+    <circle cx="0" cy="57" r="3.2" fill="url(#buddhaChampagne)" stroke="none" />
+    <circle cx="-57" cy="0" r="3.2" fill="url(#buddhaChampagne)" stroke="none" />
+    <circle cx="57" cy="0" r="3.2" fill="url(#buddhaChampagne)" stroke="none" />
+    <circle cx="40.3" cy="-40.3" r="3" fill="url(#buddhaChampagne)" stroke="none" />
+    <circle cx="-40.3" cy="40.3" r="3" fill="url(#buddhaChampagne)" stroke="none" />
+    <circle cx="-40.3" cy="-40.3" r="3" fill="url(#buddhaChampagne)" stroke="none" />
+    <circle cx="40.3" cy="40.3" r="3" fill="url(#buddhaChampagne)" stroke="none" />
+  </g>
+
+  <!-- Sacred Blooming Lotus Base -->
+  <g transform="translate(120, 184)" fill="url(#buddhaWine)">
+    <path d="M0,-14 C-10,-4 -12,6 0,10 C12,6 10,-4 0,-14 Z" />
+    <path d="M-4,8 C-20,6 -28,-6 -34,-12 C-24,-10 -14,-2 -4,8 Z" opacity="0.88" />
+    <path d="M4,8 C20,6 28,-6 34,-12 C24,-10 14,-2 4,8 Z" opacity="0.88" />
+    <path d="M-8,12 C-30,14 -44,4 -50,-2 C-38,-2 -24,4 -8,12 Z" opacity="0.72" />
+    <path d="M8,12 C30,14 44,4 50,-2 C38,-2 24,4 8,12 Z" opacity="0.72" />
+  </g>
+
+  <!-- Auspicious Gujarati Inscription -->
+  <text x="120" y="238" font-family="'Noto Serif Gujarati', 'Cormorant Garamond', serif" font-size="16" font-weight="700"
+        text-anchor="middle" fill="url(#buddhaWine)" letter-spacing="2">॥ નમો બુદ્ધાય ॥</text>
+</svg>

@@ -161,7 +161,7 @@ body.dark-mode .nav-monogram {
 }
 
 body.dark-mode .nav-monogram-icon {
-  filter: brightness(0) invert(0.92);
+  filter: drop-shadow(0 2px 8px rgba(216, 184, 138, 0.35));
 }
 
 .nav-controls {
@@ -272,11 +272,11 @@ body.dark-mode .shree-ganesh-text {
   margin-right: auto;
 }
 
-/* Custom AD Monogram Logo Presentation */
+/* Custom Illustrated Transparent AD Crest Logo */
 .ad-crest-wrapper {
   margin: 22px auto 18px;
-  width: 175px;
-  max-width: 55vw;
+  width: 240px;
+  max-width: 68vw;
   height: auto;
   position: relative;
   cursor: pointer;
@@ -293,12 +293,12 @@ body.dark-mode .shree-ganesh-text {
   height: auto;
   display: block;
   object-fit: contain;
-  filter: drop-shadow(0 8px 20px rgba(43, 34, 32, 0.08));
+  filter: drop-shadow(0 10px 24px rgba(43, 34, 32, 0.14));
   transition: transform 0.5s ease, filter 0.35s ease;
 }
 
 body.dark-mode .ad-crest-img {
-  filter: brightness(0) invert(0.92) drop-shadow(0 8px 22px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 10px 26px rgba(216, 184, 138, 0.25));
 }
 
 .ad-crest-wrapper:hover .ad-crest-img {
@@ -873,8 +873,8 @@ body.dark-mode .event-info-item svg {
 .event-location-pill {
   background: rgba(197, 146, 44, 0.12);
   border: 1px solid var(--card-border);
-  border-radius: 8px;
-  padding: 8px 12px;
+  border-radius: 10px;
+  padding: 9px 12px;
   font-size: 12px;
   color: var(--text-main);
   text-align: center;
@@ -882,6 +882,136 @@ body.dark-mode .event-info-item svg {
   align-items: center;
   justify-content: center;
   gap: 6px;
+  text-decoration: none;
+  line-height: 1.35;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+a.event-location-pill:hover {
+  transform: translateY(-2px);
+  background: rgba(189, 161, 120, 0.22);
+  border-color: var(--gold-primary);
+}
+
+/* ==========================================================================
+   HALDI SPECIAL THEMES: GROOM (YELLOW THEME) & BRIDE (PINK THEME)
+   ========================================================================== */
+.theme-color-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  align-self: center;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  margin-bottom: 12px;
+}
+
+/* Groom Side Haldi: Warm Pastel Yellow Theme */
+.event-card.card-haldi-yellow {
+  background: linear-gradient(165deg, #fffdf0 0%, #fef5d4 100%);
+  box-shadow: 0 14px 34px rgba(217, 155, 22, 0.14), 0 0 0 1.5px #e6b83a;
+}
+
+.event-card.card-haldi-yellow::before,
+.event-card.card-haldi-yellow::after {
+  border-color: #d99b16;
+}
+
+.event-card.card-haldi-yellow .event-num-badge {
+  background: linear-gradient(135deg, #facc15, #ca8a04);
+  color: #3f2802;
+}
+
+.event-card.card-haldi-yellow .event-icon-box {
+  background: rgba(250, 204, 21, 0.18);
+  border-color: #d99b16;
+}
+
+.event-card.card-haldi-yellow .event-title-main,
+.event-card.card-haldi-yellow .event-title-sub {
+  color: #854d0e;
+}
+
+.event-card.card-haldi-yellow .theme-color-pill {
+  background: rgba(250, 204, 21, 0.28);
+  border: 1px solid #eab308;
+  color: #713f12;
+}
+
+.event-card.card-haldi-yellow .event-location-pill {
+  background: rgba(250, 204, 21, 0.16);
+  border-color: rgba(202, 138, 4, 0.35);
+}
+
+body.dark-mode .event-card.card-haldi-yellow {
+  background: linear-gradient(165deg, rgba(66, 48, 12, 0.92) 0%, rgba(42, 30, 8, 0.95) 100%);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), 0 0 0 1.5px rgba(250, 204, 21, 0.55);
+}
+
+body.dark-mode .event-card.card-haldi-yellow .event-title-main,
+body.dark-mode .event-card.card-haldi-yellow .event-title-sub {
+  color: #fde047;
+}
+
+body.dark-mode .event-card.card-haldi-yellow .theme-color-pill {
+  background: rgba(250, 204, 21, 0.22);
+  color: #fef08a;
+}
+
+/* Bride Side Haldi: Soft Blush Pink Theme */
+.event-card.card-haldi-pink {
+  background: linear-gradient(165deg, #fff5f8 0%, #fce3ec 100%);
+  box-shadow: 0 14px 34px rgba(219, 90, 130, 0.14), 0 0 0 1.5px #e68aa8;
+}
+
+.event-card.card-haldi-pink::before,
+.event-card.card-haldi-pink::after {
+  border-color: #d95d89;
+}
+
+.event-card.card-haldi-pink .event-num-badge {
+  background: linear-gradient(135deg, #f472b6, #be185d);
+  color: #fff;
+}
+
+.event-card.card-haldi-pink .event-icon-box {
+  background: rgba(244, 114, 182, 0.16);
+  border-color: #d95d89;
+}
+
+.event-card.card-haldi-pink .event-title-main,
+.event-card.card-haldi-pink .event-title-sub {
+  color: #9d174d;
+}
+
+.event-card.card-haldi-pink .theme-color-pill {
+  background: rgba(244, 114, 182, 0.22);
+  border: 1px solid #ec4899;
+  color: #831843;
+}
+
+.event-card.card-haldi-pink .event-location-pill {
+  background: rgba(244, 114, 182, 0.14);
+  border-color: rgba(219, 39, 119, 0.3);
+}
+
+body.dark-mode .event-card.card-haldi-pink {
+  background: linear-gradient(165deg, rgba(64, 22, 42, 0.92) 0%, rgba(40, 14, 27, 0.95) 100%);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), 0 0 0 1.5px rgba(244, 114, 182, 0.55);
+}
+
+body.dark-mode .event-card.card-haldi-pink .event-title-main,
+body.dark-mode .event-card.card-haldi-pink .event-title-sub {
+  color: #f9a8d4;
+}
+
+body.dark-mode .event-card.card-haldi-pink .theme-color-pill {
+  background: rgba(244, 114, 182, 0.22);
+  color: #fbcfe8;
 }
 
 /* ==========================================================================
@@ -1149,17 +1279,84 @@ body.dark-mode .tahuko-title {
 }
 
 .footer-crest {
-  width: 105px;
+  width: 145px;
   height: auto;
   margin: 0 auto 18px;
-  opacity: 0.95;
+  opacity: 0.96;
   display: block;
   object-fit: contain;
+  filter: drop-shadow(0 6px 16px rgba(43, 34, 32, 0.12));
   transition: filter 0.3s ease;
 }
 
 body.dark-mode .footer-crest {
-  filter: brightness(0) invert(0.92);
+  filter: drop-shadow(0 6px 18px rgba(216, 184, 138, 0.28));
+}
+
+/* Family Contact Pills Inside Venue Cards & Contact Section */
+.venue-contacts-box {
+  margin-top: 14px;
+  margin-bottom: 18px;
+  padding: 14px 16px;
+  background: rgba(189, 161, 120, 0.08);
+  border: 1px dashed var(--card-border);
+  border-radius: 14px;
+}
+
+.venue-contacts-title {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--royal-wine);
+  margin-bottom: 10px;
+}
+
+body.dark-mode .venue-contacts-title {
+  color: var(--gold-light);
+}
+
+.venue-contacts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-row-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 13.5px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-row-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold-primary);
+  box-shadow: 0 4px 12px rgba(43, 34, 32, 0.08);
+}
+
+.contact-person-name {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.contact-person-phone {
+  font-weight: 700;
+  color: var(--royal-wine);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+body.dark-mode .contact-person-phone {
+  color: var(--gold-light);
 }
 
 .footer-couple-names {
@@ -1277,7 +1474,7 @@ body.dark-mode .footer-couple-names {
     font-size: 42px;
   }
   .ad-crest-wrapper {
-    width: 148px;
+    width: 195px;
   }
   .side-toggle-pill {
     padding: 4px;
@@ -1737,4 +1934,12 @@ body.lang-mode-gu a.lang-gu,
 body.lang-mode-gu strong.lang-gu,
 body.lang-mode-gu em.lang-gu {
   display: inline !important;
+}
+
+/* Groom vs Bride Side Invocation Visibility (Shree Ganeshay Namah vs Namo Buddhay) */
+body:not(.side-mode-bride) .bride-only-inv {
+  display: none !important;
+}
+body.side-mode-bride .groom-only-inv {
+  display: none !important;
 }
