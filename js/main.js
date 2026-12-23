@@ -126,7 +126,141 @@ document.addEventListener('DOMContentLoaded', () => {
 
   updateSideDisplay(currentSide);
 
-  // 6. GALLERY LIGHTBOX MODAL
+  // 6. BACKGROUND MUSIC CONTROLLER (KEHNE KO JASHN-E-BAHARA HAI + FALLBACK)
+  const audioToggle = document.getElementById('audio-toggle');
+  const fallbackAudio = document.getElementById('wedding-audio');
+  let ytPlayer = null;
+  let ytReady = false;
+  let ytFailed = false;
+  let isPlayingMusic = false;
+  let pendingPlayMusic = false;
+
+  function setMusicPlayingUI(playing) {
+    isPlayingMusic = playing;
+    if (audioToggle) {
+      audioToggle.classList.toggle('paused', !playing);
+    }
+  }
+
+  function playFallbackAudio() {
+    if (!fallbackAudio) return;
+    fallbackAudio.volume = 0.65;
+    fallbackAudio.play().then(() => setMusicPlayingUI(true)).catch(() => {});
+  }
+
+  window.startWeddingMusic = function() {
+    pendingPlayMusic = true;
+    if (ytReady && ytPlayer && !ytFailed) {
+      try {
+        ytPlayer.unMute();
+        ytPlayer.setVolume(75);
+        ytPlayer.playVideo();
+        setMusicPlayingUI(true);
+        return;
+      } catch (e) {}
+    }
+    if (ytFailed) {
+      playFallbackAudio();
+    }
+  };
+
+  window.pauseWeddingMusic = function() {
+    pendingPlayMusic = false;
+    if (ytReady && ytPlayer && !ytFailed) {
+      try { ytPlayer.pauseVideo(); } catch (e) {}
+    }
+    if (fallbackAudio && !fallbackAudio.paused) {
+      fallbackAudio.pause();
+    }
+    setMusicPlayingUI(false);
+  };
+
+  if (audioToggle) {
+    audioToggle.addEventListener('click', () => {
+      if (isPlayingMusic) {
+        audioToggle.dataset.userPaused = '1';
+        window.pauseWeddingMusic();
+      } else {
+        delete audioToggle.dataset.userPaused;
+        window.startWeddingMusic();
+        if (!ytReady && !ytFailed) {
+          // If YouTube API is still buffering, ensure quick feedback & fallback if needed
+          setTimeout(() => {
+            if (!isPlayingMusic && (!ytReady || ytFailed)) {
+              playFallbackAudio();
+            }
+          }, 1800);
+        }
+      }
+    });
+  }
+
+  // Load official YouTube IFrame API for "Jashn-E-Bahaaraa" (YYq0zm67bH8)
+  window.onYouTubeIframeAPIReady = function() {
+    const hostEl = document.getElementById('yt-bgm-player');
+    if (!hostEl || !window.YT || !window.YT.Player) {
+      ytFailed = true;
+      return;
+    }
+    ytPlayer = new window.YT.Player('yt-bgm-player', {
+      height: '1',
+      width: '1',
+      videoId: 'YYq0zm67bH8',
+      playerVars: {
+        autoplay: 0,
+        controls: 0,
+        disablekb: 1,
+        fs: 0,
+        iv_load_policy: 3,
+        loop: 1,
+        playlist: 'YYq0zm67bH8',
+        playsinline: 1,
+        rel: 0,
+        origin: window.location.origin === 'null' ? undefined : window.location.origin
+      },
+      events: {
+        onReady: function() {
+          ytReady = true;
+          if (pendingPlayMusic && !(audioToggle && audioToggle.dataset.userPaused)) {
+            if (fallbackAudio && !fallbackAudio.paused) fallbackAudio.pause();
+            try {
+              ytPlayer.unMute();
+              ytPlayer.setVolume(75);
+              ytPlayer.playVideo();
+              setMusicPlayingUI(true);
+            } catch (e) {}
+          }
+        },
+        onStateChange: function(ev) {
+          if (ev.data === window.YT.PlayerState.PLAYING) {
+            if (fallbackAudio && !fallbackAudio.paused) fallbackAudio.pause();
+            setMusicPlayingUI(true);
+          } else if (ev.data === window.YT.PlayerState.PAUSED) {
+            setMusicPlayingUI(false);
+          } else if (ev.data === window.YT.PlayerState.ENDED) {
+            try { ytPlayer.playVideo(); } catch (e) {}
+          }
+        },
+        onError: function() {
+          ytFailed = true;
+          if (pendingPlayMusic) playFallbackAudio();
+        }
+      }
+    });
+  };
+
+  if (!document.querySelector('script[src*="youtube.com/iframe_api"]')) {
+    const ytScript = document.createElement('script');
+    ytScript.src = 'https://www.youtube.com/iframe_api';
+    ytScript.async = true;
+    ytScript.onerror = function() {
+      ytFailed = true;
+      if (pendingPlayMusic) playFallbackAudio();
+    };
+    document.head.appendChild(ytScript);
+  }
+
+  // 7. GALLERY LIGHTBOX MODAL
   const galleryItems = document.querySelectorAll('.gallery-item');
   const lightbox = document.getElementById('lightbox-modal');
   const lightboxImg = document.getElementById('lightbox-img');

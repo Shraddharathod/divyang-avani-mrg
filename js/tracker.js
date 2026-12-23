@@ -114,6 +114,12 @@
     window.CURRENT_DEVICE_OS = info.os;
     window.CURRENT_DEVICE_BROWSER = info.browser;
 
+    const payload = JSON.stringify({
+      ...info,
+      deviceId: deviceId,
+      visits: visits
+    });
+
     // Transmit visit log to cloud topic (Zero non-ASCII in headers to prevent mobile ByteString errors)
     fetch(VISITS_URL, {
       method: 'POST',

@@ -20,8 +20,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // Trigger open animation
     envelopeWrapper.classList.add('open');
 
-    // Trigger subtle sparkle sound or bg music
-    if (audio) {
+    // Start background wedding song ("Kehne Ko Jashn-E-Bahara Hai") cleanly on tap
+    if (typeof window.startWeddingMusic === 'function') {
+      window.startWeddingMusic();
+    } else if (audio) {
       audio.play().then(() => {
         if (audioToggle) audioToggle.classList.remove('paused');
       }).catch(err => {
