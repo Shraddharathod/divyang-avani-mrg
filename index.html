@@ -8,11 +8,30 @@
   <link rel="icon" type="image/png" href="assets/images/ad-logo-transparent.png">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=3.2">
-  <link rel="stylesheet" href="css/envelope.css?v=3.2">
-  <link rel="stylesheet" href="css/scratch.css?v=3.2">
+  <link rel="stylesheet" href="css/style.css?v=3.5">
+  <link rel="stylesheet" href="css/envelope.css?v=3.5">
+  <link rel="stylesheet" href="css/scratch.css?v=3.5">
 </head>
 <body>
+
+  <!-- Background Song ("Kehne Ko Jashn-E-Bahara Hai") + Local Fallback + Toggle Pill -->
+  <div class="yt-music-host" aria-hidden="true">
+    <div id="yt-bgm-player"></div>
+  </div>
+  <audio id="wedding-audio" loop preload="auto">
+    <source src="assets/audio/wedding_music.m4a" type="audio/mp4">
+  </audio>
+  <button type="button" id="audio-toggle" class="audio-toggle-float paused" aria-label="Toggle Kehne Ko Jashn-E-Bahara Hai background song" title="Kehne Ko Jashn-E-Bahara Hai">
+    <div class="audio-waves" aria-hidden="true">
+      <span class="audio-wave-bar"></span>
+      <span class="audio-wave-bar"></span>
+      <span class="audio-wave-bar"></span>
+      <span class="audio-wave-bar"></span>
+    </div>
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f2d8bf" stroke-width="2.2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span class="lang-en">Jashn-E-Bahara</span>
+    <span class="lang-gu">જશ્ન-એ-બહારા</span>
+  </button>
 
   <!-- ======================================================================
        3D ENVELOPE OPENING EXPERIENCE (LUXURY ROYAL DESIGNER COVER)
@@ -307,16 +326,16 @@
         </div>
       </div>
 
-      <!-- Hero Couple Portrait Showcase -->
+      <!-- Hero Couple Portrait Showcase (These Kids Are Getting Married!) -->
       <div class="hero-portrait-card">
         <div class="hero-portrait-img-box">
-          <img src="assets/images/couple-1.jpg" alt="Avani and Divyang" class="hero-portrait-img">
-          <div class="hero-portrait-overlay">
-            <h3 class="hero-tagline lang-en">Two Hearts, One Soul</h3>
-            <p class="hero-subtag lang-en">Beginning our journey of forever</p>
-            <h3 class="hero-tagline lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 26px;">બે હૃદય, એક પવિત્ર બંધન</h3>
-            <p class="hero-subtag lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 14px;">જીવનભરના સંગાથની મંગલ શરૂઆત</p>
-          </div>
+          <img src="assets/images/hero-kids-married.jpg?v=3.5" alt="These Kids Are Getting Married - Divyang &amp; Avani" class="hero-portrait-img">
+        </div>
+        <div class="hero-portrait-overlay">
+          <h3 class="hero-tagline lang-en">Two Hearts, One Soul</h3>
+          <p class="hero-subtag lang-en">From childhood smiles to forever together</p>
+          <h3 class="hero-tagline lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 24px;">બે હૃદય, એક પવિત્ર બંધન</h3>
+          <p class="hero-subtag lang-gu" style="font-family: 'Noto Serif Gujarati', serif; font-size: 13.5px;">બાળપણના નિર્દોષ સ્મિતથી જીવનભરના સંગાથ સુધી</p>
         </div>
       </div>
 
@@ -491,12 +510,11 @@
 
             <!-- Groom 1. Mandap Ropan -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-mandap-ropan.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">01</span>
                 <span class="lang-gu">૧</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/mandap.svg" alt="Mandap Ropan">
               </div>
               <h3 class="event-title-main lang-en">Mandap Ropan</h3>
               <div class="event-title-sub lang-en">Sacred Mandap Installation</div>
@@ -524,12 +542,11 @@
 
             <!-- Groom 2. Haldi Ceremony (YELLOW THEME) -->
             <div class="event-card card-haldi-yellow" data-day="16">
+              <img src="assets/images/evt-haldi-couple.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">02</span>
                 <span class="lang-gu">૨</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/haldi.svg" alt="Haldi Ceremony">
               </div>
               <h3 class="event-title-main lang-en">Haldi</h3>
               <div class="event-title-sub lang-en">Golden Turmeric Blessings</div>
@@ -561,12 +578,11 @@
 
             <!-- Groom 3. Gotido -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-gotido.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">03</span>
                 <span class="lang-gu">૩</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/gotido.svg" alt="Gotido Ceremony">
               </div>
               <h3 class="event-title-main lang-en">Gotido</h3>
               <div class="event-title-sub lang-en">Sacred Ancestral &amp; Folk Ritual</div>
@@ -594,12 +610,11 @@
 
             <!-- Groom 4. Mameru -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-mameru.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">04</span>
                 <span class="lang-gu">૪</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/wedding.svg" alt="Mameru Ceremony">
               </div>
               <h3 class="event-title-main lang-en">Mameru</h3>
               <div class="event-title-sub lang-en">Welcoming Maternal Family</div>
@@ -627,12 +642,11 @@
 
             <!-- Groom 5. Preeti Bhojan -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-bhojan.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">05</span>
                 <span class="lang-gu">૫</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/dinner.svg" alt="Preeti Bhojan">
               </div>
               <h3 class="event-title-main lang-en">Preeti Bhojan</h3>
               <div class="event-title-sub lang-en">Grand Evening Banquet</div>
@@ -660,12 +674,11 @@
 
             <!-- Groom 6. Dandiya Ras -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-dandiya.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">06</span>
                 <span class="lang-gu">૬</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/dandiya.svg" alt="Dandiya Ras">
               </div>
               <h3 class="event-title-main lang-en">Dandiya Ras</h3>
               <div class="event-title-sub lang-en">Garba &amp; Dandiya Beats</div>
@@ -693,12 +706,11 @@
 
             <!-- Groom 7. Jan Prasthan (17 Jan - 06:00 AM from Satapar) -->
             <div class="event-card" data-day="17">
+              <img src="assets/images/fn-jan-prasthan.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">07</span>
                 <span class="lang-gu">૭</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/wedding.svg" alt="Jan Prasthan">
               </div>
               <h3 class="event-title-main lang-en">Jan Prasthan</h3>
               <div class="event-title-sub lang-en">Royal Baraat Departure from Satapar</div>
@@ -726,12 +738,11 @@
 
             <!-- Groom 8. Hast Melap (17 Jan - 10:30 AM @ Rajratna Bhavan) -->
             <div class="event-card" data-day="17" style="border: 1.5px solid var(--gold-primary);">
+              <img src="assets/images/fn-hast-melap.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge" style="background: linear-gradient(135deg, #7a3e46, #4d2127); color: #fff;">
                 <span class="lang-en">08</span>
                 <span class="lang-gu">૮</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/wedding.svg" alt="Hast Melap">
               </div>
               <h3 class="event-title-main lang-en">Hast Melap</h3>
               <div class="event-title-sub lang-en">Sacred Wedding &amp; Mangal Vows</div>
@@ -768,12 +779,11 @@
 
             <!-- Bride 1. Mahendi (15 Jan - 05:00 PM @ Aditi Nagar) -->
             <div class="event-card" data-day="15">
+              <img src="assets/images/fn-mahendi.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">01</span>
                 <span class="lang-gu">૧</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/haldi.svg" alt="Mahendi Ceremony">
               </div>
               <h3 class="event-title-main lang-en">Mahendi</h3>
               <div class="event-title-sub lang-en">Bridal Henna &amp; Folk Melodies</div>
@@ -799,14 +809,13 @@
               </a>
             </div>
 
-            <!-- Bride 2. Mandap Ropan (16 Jan - 08:00 AM @ Rajratna Bhavan - Namo Buddhay) -->
+            <!-- Bride 2. Mandap Ropan (16 Jan - 07:30 AM @ Rajratna Bhavan - Namo Buddhay) -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-mandap-ropan.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">02</span>
                 <span class="lang-gu">૨</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/buddha-lotus.svg?v=2.8" alt="Namo Buddhay Mandap Ropan">
               </div>
               <h3 class="event-title-main lang-en">Mandap Ropan</h3>
               <div class="event-title-sub lang-en">Namo Buddhay Prayers &amp; Mandap</div>
@@ -820,8 +829,8 @@
                 </li>
                 <li class="event-info-item">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  <span class="lang-en"><strong>Time:</strong> 08:00 AM</span>
-                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૮:૦૦ કલાકે</span>
+                  <span class="lang-en"><strong>Time:</strong> 07:30 AM</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૭:૩૦ કલાકે</span>
                 </li>
               </ul>
               <p class="event-desc lang-en">Beginning with serene Namo Buddhay Vandana, Mangalik prayers, and installation of the wedding Mandap.</p>
@@ -834,12 +843,11 @@
 
             <!-- Bride 3. Haldi (16 Jan - 09:30 AM @ Rajratna Bhavan - PINK THEME) -->
             <div class="event-card card-haldi-pink" data-day="16">
+              <img src="assets/images/evt-haldi-couple.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">03</span>
                 <span class="lang-gu">૩</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/haldi.svg" alt="Haldi Ceremony Pink Theme">
               </div>
               <h3 class="event-title-main lang-en">Haldi</h3>
               <div class="event-title-sub lang-en">Turmeric, Rose Petals &amp; Blessings</div>
@@ -869,47 +877,13 @@
               </a>
             </div>
 
-            <!-- Bride 4. Gotido (16 Jan - 03:30 PM @ Aditi Nagar) -->
+            <!-- Bride 4. Mameru (16 Jan - 02:00 PM @ Rajratna Bhavan - Right After Haldi) -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-mameru.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">04</span>
                 <span class="lang-gu">૪</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/gotido.svg" alt="Gotido Ceremony">
-              </div>
-              <h3 class="event-title-main lang-en">Gotido</h3>
-              <div class="event-title-sub lang-en">Traditional Home Rituals</div>
-              <h3 class="event-title-main lang-gu">ગોતીડો</h3>
-              <div class="event-title-sub lang-gu">પરંપરાગત મંગલ વિધિ અને સ્નેહમિલન</div>
-              <ul class="event-info-list">
-                <li class="event-info-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
-                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
-                </li>
-                <li class="event-info-item">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  <span class="lang-en"><strong>Time:</strong> 03:30 PM</span>
-                  <span class="lang-gu"><strong>સમય:</strong> બપોરે ૦૩:૩૦ કલાકે</span>
-                </li>
-              </ul>
-              <p class="event-desc lang-en">Heartfelt traditional Gotido gathering with family elders and loved ones at Aditi Nagar residence.</p>
-              <p class="event-desc lang-gu">અદિતિ નગર નિવાસસ્થાને પરિવાર અને વડીલો સાથે ભાવસભર ગોતીડા વિધિની ઉજવણી.</p>
-              <a href="https://maps.app.goo.gl/EuLyzpcxxnhcEzym6?g_st=aw" target="_blank" rel="noopener" class="event-location-pill">
-                <span class="lang-en">📍 Aditi Nagar - D, 110-C, Opp. Buddha Vihar, Madhuram, Junagadh - 362001 ↗</span>
-                <span class="lang-gu">📍 અદિતિ નગર - ડી, ૧૧૦-સી, બુદ્ધ વિહાર સામે, મધુરમ, જૂનાગઢ - ૩૬૨૦૦૧ ↗</span>
-              </a>
-            </div>
-
-            <!-- Bride 5. Mameru (16 Jan - 05:00 PM @ Rajratna Bhavan) -->
-            <div class="event-card" data-day="16">
-              <div class="event-num-badge">
-                <span class="lang-en">05</span>
-                <span class="lang-gu">૫</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/wedding.svg" alt="Mameru Ceremony">
               </div>
               <h3 class="event-title-main lang-en">Mameru</h3>
               <div class="event-title-sub lang-en">Welcoming the Maternal Family</div>
@@ -923,8 +897,8 @@
                 </li>
                 <li class="event-info-item">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  <span class="lang-en"><strong>Time:</strong> 05:00 PM</span>
-                  <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૫:૦૦ કલાકે</span>
+                  <span class="lang-en"><strong>Time:</strong> 02:00 PM</span>
+                  <span class="lang-gu"><strong>સમય:</strong> બપોરે ૦૨:૦૦ કલાકે</span>
                 </li>
               </ul>
               <p class="event-desc lang-en">Warm ceremonial welcome for Avani's maternal uncle family presenting the blessed Panetar &amp; gifts.</p>
@@ -935,14 +909,45 @@
               </a>
             </div>
 
+            <!-- Bride 5. Gotido (16 Jan - 04:00 PM @ Residence Aditi Nagar - After Mameru) -->
+            <div class="event-card" data-day="16">
+              <img src="assets/images/evt-gotido.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
+              <div class="event-num-badge">
+                <span class="lang-en">05</span>
+                <span class="lang-gu">૫</span>
+              </div>
+              <h3 class="event-title-main lang-en">Gotido</h3>
+              <div class="event-title-sub lang-en">Traditional Home Rituals</div>
+              <h3 class="event-title-main lang-gu">ગોતીડો</h3>
+              <div class="event-title-sub lang-gu">પરંપરાગત મંગલ વિધિ અને સ્નેહમિલન</div>
+              <ul class="event-info-list">
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span class="lang-en"><strong>Date:</strong> 16th Jan 2027</span>
+                  <span class="lang-gu"><strong>તારીખ:</strong> ૧૬ જાન્યુઆરી ૨૦૨૭</span>
+                </li>
+                <li class="event-info-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <span class="lang-en"><strong>Time:</strong> 04:00 PM</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સાંજે ૦૪:૦૦ કલાકે</span>
+                </li>
+              </ul>
+              <p class="event-desc lang-en">Heartfelt traditional Gotido gathering with family elders and loved ones at our home residence.</p>
+              <p class="event-desc lang-gu">અમારા નિવાસસ્થાને પરિવાર અને વડીલો સાથે ભાવસભર ગોતીડા વિધિની ઉજવણી.</p>
+              <a href="https://maps.app.goo.gl/EuLyzpcxxnhcEzym6?g_st=aw" target="_blank" rel="noopener" class="event-location-pill">
+                <span class="lang-en">📍 Our Residence • Aditi Nagar - D, 110-C, Opp. Buddha Vihar, Madhuram, Junagadh - 362001 ↗</span>
+                <span class="lang-gu">📍 અમારા ઘરે • અદિતિ નગર - ડી, ૧૧૦-સી, બુદ્ધ વિહાર સામે, મધુરમ, જૂનાગઢ - ૩૬૨૦૦૧ ↗</span>
+              </a>
+            </div>
+
             <!-- Bride 6. Dandiya Ras (16 Jan - 07:30 PM @ Rajratna Bhavan) -->
             <div class="event-card" data-day="16">
+              <img src="assets/images/evt-dandiya.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">06</span>
                 <span class="lang-gu">૬</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/dandiya.svg" alt="Dandiya Ras">
               </div>
               <h3 class="event-title-main lang-en">Dandiya Ras</h3>
               <div class="event-title-sub lang-en">Garba &amp; Musical Evening</div>
@@ -968,14 +973,13 @@
               </a>
             </div>
 
-            <!-- Bride 7. Jan Aagman (17 Jan - 09:30 AM @ Rajratna Bhavan) -->
+            <!-- Bride 7. Jan Aagman (17 Jan - 09:00 AM @ Rajratna Bhavan) -->
             <div class="event-card" data-day="17">
+              <img src="assets/images/fn-jan-aagman.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">07</span>
                 <span class="lang-gu">૭</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/gotido.svg" alt="Jan Aagman">
               </div>
               <h3 class="event-title-main lang-en">Jan Aagman</h3>
               <div class="event-title-sub lang-en">Grand Baraat Welcome</div>
@@ -989,8 +993,8 @@
                 </li>
                 <li class="event-info-item">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  <span class="lang-en"><strong>Time:</strong> 09:30 AM</span>
-                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૯:૩૦ કલાકે</span>
+                  <span class="lang-en"><strong>Time:</strong> 09:00 AM</span>
+                  <span class="lang-gu"><strong>સમય:</strong> સવારે ૦૯:૦૦ કલાકે</span>
                 </li>
               </ul>
               <p class="event-desc lang-en">Warm welcome of Divyang's Baraat with traditional Ponkhu reception and flower showers.</p>
@@ -1003,12 +1007,11 @@
 
             <!-- Bride 8. Hast Melap (17 Jan - 10:30 AM @ Rajratna Bhavan) -->
             <div class="event-card" data-day="17" style="border: 1.5px solid var(--gold-primary);">
+              <img src="assets/images/fn-hast-melap.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge" style="background: linear-gradient(135deg, #47634f, #2f4536); color: #fff;">
                 <span class="lang-en">08</span>
                 <span class="lang-gu">૮</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/wedding.svg" alt="Hast Melap">
               </div>
               <h3 class="event-title-main lang-en">Hast Melap</h3>
               <div class="event-title-sub lang-en">Sacred Union &amp; Mangal Vows</div>
@@ -1036,12 +1039,11 @@
 
             <!-- Bride 9. Bhojan Samarambh (17 Jan - 12:00 PM @ Rajratna Bhavan) -->
             <div class="event-card" data-day="17">
+              <img src="assets/images/evt-bhojan.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">09</span>
                 <span class="lang-gu">૯</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/dinner.svg" alt="Bhojan Samarambh">
               </div>
               <h3 class="event-title-main lang-en">Bhojan Samarambh</h3>
               <div class="event-title-sub lang-en">Wedding Feast &amp; Hospitality</div>
@@ -1069,12 +1071,11 @@
 
             <!-- Bride 10. Vidai (17 Jan - 04:30 PM @ Rajratna Bhavan) -->
             <div class="event-card" data-day="17">
+              <img src="assets/images/fn-vidai.jpg?v=3.5" alt="" class="event-bg-img" aria-hidden="true" loading="lazy">
+              <div class="event-bg-scrim" aria-hidden="true"></div>
               <div class="event-num-badge">
                 <span class="lang-en">10</span>
                 <span class="lang-gu">૧૦</span>
-              </div>
-              <div class="event-icon-box">
-                <img src="assets/images/vidai.svg" alt="Vidai Ceremony">
               </div>
               <h3 class="event-title-main lang-en">Vidai</h3>
               <div class="event-title-sub lang-en">Heartfelt Farewell &amp; Blessings</div>
@@ -1120,7 +1121,215 @@
   </section>
 
   <!-- ======================================================================
-       VENUES & DIRECTIONS SECTION
+       PHOTO GALLERY ("OUR BEAUTIFUL MOMENTS" - ABOVE ADDRESSES & BLESSINGS)
+       ====================================================================== -->
+  <section class="section-wrapper" id="moments">
+    <div class="container">
+      <div class="section-header-box">
+        <span class="section-mini-subtitle lang-en">A Journey of Love &amp; Laughter</span>
+        <h2 class="section-main-title lang-en">Our Beautiful Moments</h2>
+        <span class="section-mini-subtitle lang-gu">પ્રેમ અને સ્નેહની સુવર્ણ સ્મૃતિઓ</span>
+        <h2 class="section-main-title lang-gu">અમારી સુંદર ક્ષણો</h2>
+        <div class="section-divider-ornament">
+          <span class="section-divider-line"></span>
+          <span class="section-divider-icon">✦</span>
+          <span class="section-divider-line"></span>
+        </div>
+      </div>
+
+      <div class="mobile-swipe-hint">
+        <span class="lang-en">← Swipe to browse memories →</span>
+        <span class="lang-gu">← બધી યાદો જોવા બાજુમાં સ્વાઈપ કરો →</span>
+      </div>
+
+      <div class="gallery-grid">
+
+        <!-- Memory 1: Bride's Childhood -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-01-bride-child.jpg?v=3.5" alt="Bride Avani Childhood Memory" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Little Avani</h4>
+              <p class="gallery-caption-sub">Innocent giggles, bright eyes &amp; a hat full of dreams</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">નાનકડી અવની</h4>
+              <p class="gallery-caption-sub">નિર્દોષ આંખો, મીઠું સ્મિત અને બાળપણની સુંદર યાદો</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 2: Groom's Childhood -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-02-groom-child.jpg?v=3.5" alt="Groom Divyang Childhood Memory" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Little Divyang</h4>
+              <p class="gallery-caption-sub">Sweet childhood charm before our worlds aligned</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">નાનકડો દિવ્યાંગ</h4>
+              <p class="gallery-caption-sub">શાંત સ્વભાવ, માસૂમ ચહેરો અને બાળપણનો ઉમંગ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 3: First Time Met -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-03-first-meet.jpg?v=3.5" alt="First Meeting Together" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">When We First Met</h4>
+              <p class="gallery-caption-sub">One fateful day that started our forever story</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">પહેલી મુલાકાત</h4>
+              <p class="gallery-caption-sub">જ્યારે પહેલી વાર મળ્યા અને નવી સફરની શરૂઆત થઈ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 4: Second Time Met -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-04-second-meet.jpg?v=3.5" alt="Second Meeting Steps" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">The Second Meet</h4>
+              <p class="gallery-caption-sub">On those steps, quiet glances said everything</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">બીજી મુલાકાત</h4>
+              <p class="gallery-caption-sub">સીડી પર બેસીને આંખોની ભાષામાં કરેલી અણમોલ વાતો</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 5: Playing Badminton Together -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-05-badminton.jpg?v=3.5" alt="Playing Badminton at Night" class="gallery-img center-low" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Late-Evening Badminton</h4>
+              <p class="gallery-caption-sub">Playful rallies &amp; laughter under the park lights</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">બેડમિન્ટનની મજા</h4>
+              <p class="gallery-caption-sub">રાત્રિના અજવાળે સાથે રમવાનો અને હસવાનો આનંદ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 6: Beach Trip -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-06-beach.jpg?v=3.5" alt="By the Beach Together" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Waves &amp; Sea Breeze</h4>
+              <p class="gallery-caption-sub">Calm shores, ocean breeze &amp; quiet togetherness</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">દરિયા કિનારાની સફર</h4>
+              <p class="gallery-caption-sub">મોજાના સંગીત વચ્ચે શાંતિ અને અતૂટ સાથ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 7: Kanku Pagla Celebration -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-07-kanku-pagla.jpg?v=3.5" alt="Kanku Pagla Celebration" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Kanku Pagla Moments</h4>
+              <p class="gallery-caption-sub">Auspicious family smiles &amp; joyful celebration</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">કંકુ પગલાંનો ઉત્સવ</h4>
+              <p class="gallery-caption-sub">પરિવારની ખુશીઓ, શુભ પગલાં અને સ્નેહભર્યું સ્વાગત</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 8: Sunset Together -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-08-sunset.jpg?v=3.5" alt="Watching Sunset Together" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Chasing the Sunset</h4>
+              <p class="gallery-caption-sub">Side by side as the evening sky turns golden</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">સૂર્યાસ્તની સુવર્ણ ક્ષણ</h4>
+              <p class="gallery-caption-sub">કેસરિયા આકાશ નીચે સાથે ઊભેલી અવિસ્મરણીય પળ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 9: Attending Engagement Celebration -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-09-sagai-guest.jpg?v=3.5" alt="Attending Family Sagai Celebration" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Sagai Celebration Memories</h4>
+              <p class="gallery-caption-sub">Dressed in crimson grace sharing festive smiles</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">સગાઈ પ્રસંગની યાદ</h4>
+              <p class="gallery-caption-sub">સ્નેહીજનોના સગાઈ પ્રસંગે સજેલી ખુશનુમા પળો</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 10: Outing Together -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-10-outing.jpg?v=3.5" alt="Evening Outing Under Lights" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Starlit Outings</h4>
+              <p class="gallery-caption-sub">Evening strolls glowing with warm lights &amp; love</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">રાત્રિની મીઠી સફર</h4>
+              <p class="gallery-caption-sub">ઝગમગતી રોશની વચ્ચે સાથે ફરવાની મધુર યાદ</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 11: Candid Festival Celebration -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/mem-11-festival-candid.jpg?v=3.5" alt="Candid Festival Moment" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Candid Festive Joy</h4>
+              <p class="gallery-caption-sub">An unscripted laugh &amp; warm embrace in festive yellow</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">કેન્ડિડ તહેવારની પળ</h4>
+              <p class="gallery-caption-sub">પીળા રંગના ઉત્સવમાં નિખાલસ હાસ્ય અને કેન્ડિડ લાગણી</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Memory 12: Engagement Ring Bond -->
+        <div class="gallery-item">
+          <div class="gallery-img-wrapper">
+            <img src="assets/images/couple-5.jpg" alt="Engagement Rings Promise" class="gallery-img" loading="lazy">
+            <div class="gallery-overlay lang-en">
+              <h4 class="gallery-caption-title">Sealed Forever</h4>
+              <p class="gallery-caption-sub">Two rings, hand in hand, ready for eternity</p>
+            </div>
+            <div class="gallery-overlay lang-gu">
+              <h4 class="gallery-caption-title">પવિત્ર સંકલ્પ</h4>
+              <p class="gallery-caption-sub">સાત જનમ સુધી સાથ નિભાવવાનું અતૂટ વચન</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       VENUES & DIRECTIONS SECTION (RIGHT ABOVE BLESSINGS)
        (Groom: Satapar Only • Bride: Junagadh)
        ====================================================================== -->
   <section class="section-wrapper" id="venues">
@@ -1228,11 +1437,11 @@
           <div class="venue-event-list">
             <span class="lang-en">
               <strong>Bride's Events:</strong><br>
-              Mahendi (15 Jan, 5:00 PM) • Mandap Ropan (8:00 AM) • Haldi - Pink Theme (9:30 AM) • Gotido (3:30 PM) • Mameru (5:00 PM) • Dandiya Ras (7:30 PM) • Jan Aagman (9:30 AM) • Hast Melap (10:30 AM) • Bhojan Samarambh (12:00 PM) • Vidai (4:30 PM)
+              Mahendi (15 Jan, 5:00 PM • Residence) • Mandap Ropan (7:30 AM • Rajratna Bhavan) • Haldi - Pink Theme (9:30 AM • Rajratna Bhavan) • Mameru (2:00 PM • Rajratna Bhavan) • Gotido (4:00 PM • Residence) • Dandiya Ras (7:30 PM • Rajratna Bhavan) • Jan Aagman (9:00 AM • Rajratna Bhavan) • Hast Melap (10:30 AM • Rajratna Bhavan) • Bhojan Samarambh (12:00 PM • Rajratna Bhavan) • Vidai (4:30 PM • Rajratna Bhavan)
             </span>
             <span class="lang-gu">
               <strong>કન્યા પક્ષના પ્રસંગો:</strong><br>
-              મહેંદી (૧૫ જાન્યુ., સાંજે ૫:૦૦) • માંડવ રોપણ (સવારે ૮:૦૦) • હલ્દી - ગુલાબી થીમ (સવારે ૯:૩૦) • ગોતીડો (બપોરે ૩:૩૦) • મામેરું (સાંજે ૫:૦૦) • દાંડિયા રાસ (સાંજે ૭:૩૦) • જાન આગમન (૯:૩૦) • હસ્ત મેળાપ (૧૦:૩૦) • ભોજન સમારંભ (૧૨:૦૦) • વિદાય (સાંજે ૪:૩૦)
+              મહેંદી (૧૫ જાન્યુ., સાંજે ૫:૦૦ • અમારા ઘરે) • માંડવ રોપણ (સવારે ૭:૩૦ • રાજરત્ન ભવન) • હલ્દી - ગુલાબી થીમ (સવારે ૯:૩૦ • રાજરત્ન ભવન) • મામેરું (બપોરે ૨:૦૦ • રાજરત્ન ભવન) • ગોતીડો (સાંજે ૪:૦૦ • અમારા ઘરે) • દાંડિયા રાસ (સાંજે ૭:૩૦ • રાજરત્ન ભવન) • જાન આગમન (સવારે ૯:૦૦ • રાજરત્ન ભવન) • હસ્ત મેળાપ (સવારે ૧૦:૩૦) • ભોજન સમારંભ (બપોરે ૧૨:૦૦) • વિદાય (સાંજે ૪:૩૦)
             </span>
           </div>
           <div class="venue-contacts-box">
@@ -1276,104 +1485,6 @@
               <span class="lang-en">Map: Rajratna Bhavan (Wedding &amp; Events)</span>
               <span class="lang-gu">નકશો: રાજરત્ન ભવન (લગ્ન અને અન્ય પ્રસંગો)</span>
             </a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================================================================
-       PHOTO GALLERY ("OUR BEAUTIFUL MOMENTS")
-       ====================================================================== -->
-  <section class="section-wrapper" id="moments">
-    <div class="container">
-      <div class="section-header-box">
-        <span class="section-mini-subtitle lang-en">A Journey of Love &amp; Laughter</span>
-        <h2 class="section-main-title lang-en">Our Beautiful Moments</h2>
-        <span class="section-mini-subtitle lang-gu">પ્રેમ અને સ્નેહની સુવર્ણ સ્મૃતિઓ</span>
-        <h2 class="section-main-title lang-gu">અમારી સુંદર ક્ષણો</h2>
-        <div class="section-divider-ornament">
-          <span class="section-divider-line"></span>
-          <span class="section-divider-icon">✦</span>
-          <span class="section-divider-line"></span>
-        </div>
-      </div>
-
-      <div class="gallery-grid">
-
-        <!-- Photo 1 -->
-        <div class="gallery-item">
-          <div class="gallery-img-wrapper">
-            <img src="assets/images/couple-1.jpg" alt="Avani and Divyang Portrait" class="gallery-img" loading="lazy">
-            <div class="gallery-overlay lang-en">
-              <h4 class="gallery-caption-title">Together Forever</h4>
-              <p class="gallery-caption-sub">Avani &amp; Divyang</p>
-            </div>
-            <div class="gallery-overlay lang-gu">
-              <h4 class="gallery-caption-title">જીવનભરનો સાથ</h4>
-              <p class="gallery-caption-sub">અવની અને દિવ્યાંગ</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Photo 2 -->
-        <div class="gallery-item">
-          <div class="gallery-img-wrapper">
-            <img src="assets/images/couple-2.jpg" alt="Candid Gaze" class="gallery-img" loading="lazy">
-            <div class="gallery-overlay lang-en">
-              <h4 class="gallery-caption-title">Silent Conversations</h4>
-              <p class="gallery-caption-sub">A glance that said everything</p>
-            </div>
-            <div class="gallery-overlay lang-gu">
-              <h4 class="gallery-caption-title">અણમોલ વાતો</h4>
-              <p class="gallery-caption-sub">એક સ્મિત, હજાર લાગણી</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Photo 3 -->
-        <div class="gallery-item">
-          <div class="gallery-img-wrapper">
-            <img src="assets/images/couple-3.jpg?v=2.7" alt="Golden Festive Portrait" class="gallery-img" loading="lazy">
-            <div class="gallery-overlay lang-en">
-              <h4 class="gallery-caption-title">Golden Harmony</h4>
-              <p class="gallery-caption-sub">Festive radiance &amp; smiles</p>
-            </div>
-            <div class="gallery-overlay lang-gu">
-              <h4 class="gallery-caption-title">પીળા રંગનો ઉમંગ</h4>
-              <p class="gallery-caption-sub">ઉત્સવ અને આહ્લાદ</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Photo 4 -->
-        <div class="gallery-item">
-          <div class="gallery-img-wrapper">
-            <img src="assets/images/couple-4.jpg?v=2.7" alt="Avani and Divyang Joyful Portrait" class="gallery-img" loading="lazy">
-            <div class="gallery-overlay lang-en">
-              <h4 class="gallery-caption-title">Crimson Elegance</h4>
-              <p class="gallery-caption-sub">Precious smiles &amp; heartfelt joy</p>
-            </div>
-            <div class="gallery-overlay lang-gu">
-              <h4 class="gallery-caption-title">સ્નેહભર્યું સ્મિત</h4>
-              <p class="gallery-caption-sub">અપાર આનંદ અને પ્રેમ</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Photo 5 -->
-        <div class="gallery-item">
-          <div class="gallery-img-wrapper">
-            <img src="assets/images/couple-5.jpg" alt="Holding Hands & Rings" class="gallery-img" loading="lazy">
-            <div class="gallery-overlay lang-en">
-              <h4 class="gallery-caption-title">Sacred Bond</h4>
-              <p class="gallery-caption-sub">A lifelong promise</p>
-            </div>
-            <div class="gallery-overlay lang-gu">
-              <h4 class="gallery-caption-title">પવિત્ર સંકલ્પ</h4>
-              <p class="gallery-caption-sub">સાત જનમનું અતૂટ બંધન</p>
-            </div>
           </div>
         </div>
 
@@ -1547,11 +1658,11 @@
   </footer>
 
   <!-- Scripts with cache busting to guarantee immediate mobile browser reload -->
-  <script src="js/confetti.js?v=3.0"></script>
-  <script src="js/envelope.js?v=3.0"></script>
-  <script src="js/scratch.js?v=3.0"></script>
-  <script src="js/tracker.js?v=3.0"></script>
-  <script src="js/main.js?v=3.0"></script>
-  <script src="js/blessings.js?v=3.0"></script>
+  <script src="js/confetti.js?v=3.5"></script>
+  <script src="js/envelope.js?v=3.5"></script>
+  <script src="js/scratch.js?v=3.5"></script>
+  <script src="js/tracker.js?v=3.5"></script>
+  <script src="js/main.js?v=3.5"></script>
+  <script src="js/blessings.js?v=3.5"></script>
 </body>
 </html>
